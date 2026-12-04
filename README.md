@@ -21,23 +21,18 @@ Le détail des changements par rapport au système d'origine est dans le [CHANGE
 
 ## Installation
 
-Le dépôt est privé : Foundry ne peut pas télécharger le manifeste tout seul. Deux possibilités :
+**Par URL de manifeste (Foundry, The Forge…)**
 
-**Depuis le zip de la release (recommandé)**
-1. Télécharger `ARIA_V14_PRIVATE.zip` dans la [dernière release](https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/latest).
-2. Le décompresser dans `{Données Foundry}/Data/systems/ARIA_V14_PRIVATE/`
-   (le dossier doit s'appeler exactement `ARIA_V14_PRIVATE` et contenir `system.json`).
-3. Redémarrer Foundry : le système apparaît dans l'onglet *Systèmes de jeu*.
-
-**Depuis git**
-```bash
-cd "{Données Foundry}/Data/systems"
-git clone https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE.git
+Dans *Systèmes de jeu › Installer un système* (ou *Install via Manifest* dans le Bazaar de The Forge),
+coller l'URL :
 ```
-Les compendiums compilés (`packs/`) sont inclus dans le dépôt.
+https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/latest/download/system.json
+```
 
-Si le dépôt devient public, l'installation par URL de manifeste fonctionnera directement avec :
-`https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/latest/download/system.json`
+**À la main**
+1. Télécharger `ARIA_V14_PRIVATE.zip` dans la [dernière release](https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/latest).
+2. Le décompresser dans `{Données Foundry}/Data/systems/ARIA_V14_PRIVATE/`.
+3. Redémarrer Foundry.
 
 ## Mondes existants
 
