@@ -1,0 +1,22 @@
+{
+  "name": "Perception",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "1uXnDA8WT9TSYM3V",
+  "system": {
+    "description": "<p>Représente la capacité du personnage à capter et analyser rapidement les différentes informations de son environnement.</p>",
+    "source": "ARIA",
+    "key": "perception",
+    "language": false,
+    "link1": "INT",
+    "link2": "CHA",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1uXnDA8WT9TSYM3V",
+  "effects": []
+}

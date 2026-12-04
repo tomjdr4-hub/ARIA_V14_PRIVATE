@@ -1,0 +1,23 @@
+{
+  "name": "Terrier",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "6RmsiqkTSlNlyxvK",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez excaver un terrier en un tour de jeu, &agrave; condition que le sol soit suffisamment meuble. Une fois dans ce terrier, vous &ecirc;tes l&rsquo;abri de toute menace physique</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!6RmsiqkTSlNlyxvK"
+}

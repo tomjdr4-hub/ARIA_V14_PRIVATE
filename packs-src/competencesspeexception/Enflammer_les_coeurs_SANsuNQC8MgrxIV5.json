@@ -1,0 +1,23 @@
+{
+  "_id": "SANsuNQC8MgrxIV5",
+  "name": "Enflammer les coeurs",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span style=\"font-size: 11.0pt; line-height: 107%; font-family: 'Calibri',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: Calibri; mso-fareast-theme-font: minor-latin; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-bidi-theme-font: minor-bidi; mso-ansi-language: FR; mso-fareast-language: EN-US; mso-bidi-language: AR-SA;\">Enerver les foules et les gens</span></p>",
+    "source": "",
+    "key": "enflammer-les-coeurs",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 60
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!SANsuNQC8MgrxIV5"
+}

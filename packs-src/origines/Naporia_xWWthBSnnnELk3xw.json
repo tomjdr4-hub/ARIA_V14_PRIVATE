@@ -1,0 +1,37 @@
+{
+  "_id": "xWWthBSnnnELk3xw",
+  "name": "Naporia",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Le port de Naporia est un port de passage et de d&eacute;lestage.</span></p>\n<p><span class=\"fontstyle0\">Il n&rsquo;est pas rare que certains navires y fassent halte pour y livrer leurs marchandises et les acheminer ensuite jusqu&rsquo;&agrave; Aria par voie de terre.</span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "naporia",
+    "bonuses": {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "str": 0,
+      "dex": 0,
+      "end": -2,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!xWWthBSnnnELk3xw"
+}

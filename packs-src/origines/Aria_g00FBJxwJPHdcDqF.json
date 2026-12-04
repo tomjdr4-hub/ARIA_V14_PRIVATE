@@ -1,0 +1,31 @@
+{
+  "_id": "g00FBJxwJPHdcDqF",
+  "name": "Aria",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Royaume principal au septentrion de la mer de la Morsure s&rsquo;&eacute;tendant sur la majeure partie des terres.</span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "aria",
+    "bonuses": {
+      "str": -2,
+      "dex": 0,
+      "end": 0,
+      "int": 2,
+      "cha": 0
+    },
+    "competences": [],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!g00FBJxwJPHdcDqF"
+}

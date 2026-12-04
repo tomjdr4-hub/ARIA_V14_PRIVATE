@@ -1,0 +1,23 @@
+{
+  "name": "Primitif",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "K3KJSgBvoUNbQ5wZ",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes issu d&rsquo;un monde primitif, ce qui rend difficile l&rsquo;utilisation d&rsquo;objets technologiques.<br />Lorsque vous devez faire un test impliquant un tel objet, vous devez d&rsquo;abord r&eacute;ussir un test de Comprendre l&rsquo;&eacute;trange ou subir un malus de -25.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!K3KJSgBvoUNbQ5wZ"
+}

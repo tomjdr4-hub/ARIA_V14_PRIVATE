@@ -1,0 +1,23 @@
+{
+  "name": "Courir / Sauter",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "oW1QIZLPy8LiKnTa",
+  "system": {
+    "description": "<p>Même si son nom ne concerne que ses deux activités principales, cette compétence permet en réalité d’accomplir toutes les actions physiques, y compris la nage ou l’escalade. </p>",
+    "source": "ARIA",
+    "key": "courir--sauter",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!oW1QIZLPy8LiKnTa"
+}

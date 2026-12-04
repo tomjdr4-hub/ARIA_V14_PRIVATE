@@ -1,0 +1,23 @@
+{
+  "name": "Langue de miel",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "dpASfuUKtJyqVQeD",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Par vos propos, vous &ecirc;tes capable de surseoir aux funestes destins des personnes que vous rencontrez. </span></p>\n<p><span class=\"fontstyle0\">Jusqu&rsquo;&agrave; dix fois dans la campagne, vous pouvez obtenir un r&eacute;pit d&rsquo;une journ&eacute;e avant qu&rsquo;une sentence de mort ou une ex&eacute;cution publique ait lieu.</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!dpASfuUKtJyqVQeD"
+}

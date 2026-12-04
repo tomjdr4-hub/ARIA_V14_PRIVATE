@@ -1,0 +1,23 @@
+{
+  "name": "C’est quoi la « propriété » ?",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "qKBToVQM2GvsSUlS",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ne comprenez pas le sens de ce mot et pouvez donc prendre la possession de n&rsquo;importe qui pour la donner &agrave; quelqu&rsquo;un qui vous l&rsquo;a r&eacute;clam&eacute;e</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!qKBToVQM2GvsSUlS"
+}

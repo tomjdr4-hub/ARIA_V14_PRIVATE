@@ -1,0 +1,23 @@
+{
+  "name": "Parler avec les animaux",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "mS6QRCgYg9SOR1V7",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes en mesure de comprendre les animaux et de vous faire comprendre d&rsquo;eux pendant rang en Charisme minutes (donc 13 au d&eacute;but de l&rsquo;aventure). </span></p>\n<p><span class=\"fontstyle0\">Chaque utilisation quotidienne au-del&agrave; de la premi&egrave;re se fait avec un malus cumulatif de -10 %. </span></p>\n<p><span class=\"fontstyle0\">Le malus ne peut exc&eacute;der -40 % et vous conservez toujours une chance de communiquer avec les b&ecirc;tes</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!mS6QRCgYg9SOR1V7"
+}

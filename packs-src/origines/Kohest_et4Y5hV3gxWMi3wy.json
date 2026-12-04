@@ -1,0 +1,50 @@
+{
+  "_id": "et4Y5hV3gxWMi3wy",
+  "name": "Kohest",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Pays de montagnes myst&eacute;rieux et sans fin.</span></p>\n<p><span class=\"fontstyle0\">Il se situe au septentrion-levant d&rsquo;Aria et, par voie de cons&eacute;quence, au septentrion de Varna.</span> </p>",
+    "source": "",
+    "key": "kohest",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "VMevZLTfbo8T08A0",
+        "name": "Kohestien",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 200000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue parl&eacute;e dans le Kohest, notemment par les sorci&egrave;res.</p>\n<p>Aussi appel&eacute; la langue des montagnes.</p>",
+          "source": "",
+          "key": "kohestien",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!et4Y5hV3gxWMi3wy"
+}

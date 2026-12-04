@@ -1,0 +1,23 @@
+{
+  "name": "Prodige",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "aZoBPXzc3Dy98VBX",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Choisissez l&rsquo;une de vos comp&eacute;tences et passez-la &agrave; 80 % d&eacute;finitivement. Vous ne pouvez faire appel &agrave; votre comp&eacute;tence sp&eacute;ciale que deux fois par sc&eacute;nario. </span></p>\n<p><span class=\"fontstyle0\">Un sc&eacute;nario correspond &agrave; une division majeure de l&rsquo;ouvrage &ndash; Aqabah, le voyage vers Irem, Irem, le voyage vers Kniga, etc. &ndash; et non &agrave; une simple qu&ecirc;te.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!aZoBPXzc3Dy98VBX"
+}

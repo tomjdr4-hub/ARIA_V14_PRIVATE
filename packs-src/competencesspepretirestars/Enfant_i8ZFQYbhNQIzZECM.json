@@ -1,0 +1,23 @@
+{
+  "name": "Enfant",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "i8ZFQYbhNQIzZECM",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes immature et prenez tout comme un jeu, sans percevoir les risques que vous-m&ecirc;me ou vos amis courrez</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!i8ZFQYbhNQIzZECM"
+}

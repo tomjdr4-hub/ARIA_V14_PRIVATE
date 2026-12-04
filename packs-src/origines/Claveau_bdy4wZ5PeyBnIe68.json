@@ -1,0 +1,26 @@
+{
+  "_id": "bdy4wZ5PeyBnIe68",
+  "name": "Claveau",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Claveau est s&eacute;par&eacute; du reste du monde par un gouffre d&rsquo;une trentaine de m&egrave;tres de profondeur, au fond duquel se dressent de grands cristaux blancs. </span></p>\n<p><span class=\"fontstyle0\">Un &eacute;troit pont rocheux naturel de la largeur d&rsquo;un homme permet de le traverser mais gare &agrave; celui qui ne serait pas assez agile.</span></p>",
+    "source": "",
+    "key": "claveau",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!bdy4wZ5PeyBnIe68"
+}

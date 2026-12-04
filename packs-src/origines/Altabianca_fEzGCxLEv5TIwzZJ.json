@@ -1,0 +1,55 @@
+{
+  "_id": "fEzGCxLEv5TIwzZJ",
+  "name": "Altabianca",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Cit&eacute;-&Eacute;tat insulaire de la mer de la Morsure, excessivement opulente de par sa place de<br />carrefour commercial.</span></p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "altabianca",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "cO9i1Px7hXcbw9bc",
+        "name": "Altabiancais",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 1100000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Variante de la l'Alta, proche de l'Altanegrais.</p>",
+          "source": "",
+          "key": "altabiancais",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!fEzGCxLEv5TIwzZJ"
+}

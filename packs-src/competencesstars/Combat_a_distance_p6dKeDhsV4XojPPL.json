@@ -1,0 +1,23 @@
+{
+  "name": "Combat à distance",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "p6dKeDhsV4XojPPL",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Permet d&rsquo;utiliser des armes &agrave; distance, des plus primitives (javelot, arc, pierre lanc&eacute;e&hellip;) aux plus avanc&eacute;es (fusil, pistolet ou m&ecirc;me des armes alien &agrave; distance). Un test de Comprendre l&rsquo;&eacute;trange peut &ecirc;tre requis avant d&rsquo;employer les armements les plus exotiques</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!p6dKeDhsV4XojPPL"
+}

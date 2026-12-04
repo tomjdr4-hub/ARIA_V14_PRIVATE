@@ -1,0 +1,37 @@
+{
+  "name": "Clou",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/nail-steel.webp",
+  "effects": [],
+  "_id": "3AHBQFY42XjHvwyY",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 20,
+    "qtymax": null,
+    "price": 1,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "trapping"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!3AHBQFY42XjHvwyY"
+}

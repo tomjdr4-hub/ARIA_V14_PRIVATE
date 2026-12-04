@@ -1,0 +1,23 @@
+{
+  "name": "Réflexes",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "G5GMmSkh5kkV0ez7",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Parfois, vous devrez &ecirc;tre vif pour &eacute;chapper &agrave; un &eacute;boulement, emp&ecirc;cher un monstre alien de vous arracher le pied ou retenir quelqu&rsquo;un qui vient de tr&eacute;bucher. R&eacute;flexes intervient pr&eacute;cis&eacute;ment &agrave; ce moment-l&agrave;. Cette comp&eacute;tence intervient aussi lors des combats pour d&eacute;terminer qui agit en premier.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "FOR",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!G5GMmSkh5kkV0ez7"
+}

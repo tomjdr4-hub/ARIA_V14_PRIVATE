@@ -1,0 +1,23 @@
+{
+  "name": "5 paires de mains",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "7z9ifphT8aYDO8GU",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes capable de vous servir de tous vos membres comme des mains ou des pieds, indiff&eacute;remment. Et vous en avez dix ! Cependant, vous ne pouvez pas coordonner plus de trois paires simultan&eacute;ment. Vous pouvez employer jusqu&rsquo;&agrave; 6 outils ou armes en m&ecirc;me temps et agir jusqu&rsquo;&agrave; 6 fois par tour.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!7z9ifphT8aYDO8GU"
+}

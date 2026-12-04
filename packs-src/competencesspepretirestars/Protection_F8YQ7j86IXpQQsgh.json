@@ -1,0 +1,23 @@
+{
+  "name": "Protection",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "F8YQ7j86IXpQQsgh",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes fait de m&eacute;tal (Protection 5)</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!F8YQ7j86IXpQQsgh"
+}

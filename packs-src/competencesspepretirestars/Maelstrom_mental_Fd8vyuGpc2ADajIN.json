@@ -1,0 +1,23 @@
+{
+  "name": "Maelstrom mental",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "Fd8vyuGpc2ADajIN",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ressentez des &eacute;motions extr&ecirc;mement violentes. Vous ne savez pas &ecirc;tre &laquo; un peu amicale &raquo;, vous &ecirc;tes une amie &agrave; la vie &agrave; la mort. Vous n&rsquo;&ecirc;tes pas &laquo; vex&eacute;e &raquo;, vous &ecirc;tes pr&ecirc;te &agrave; tuer celui qui vous a insult&eacute;e. Cela ne veut pas dire que vous &ecirc;tes incapable de garder votre calme, au contraire. Mais lorsque vous le perdez, vous &ecirc;tes soumise &agrave; des &eacute;motions particuli&egrave;rement violentes.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Fd8vyuGpc2ADajIN"
+}

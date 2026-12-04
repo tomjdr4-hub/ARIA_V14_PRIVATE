@@ -1,0 +1,38 @@
+{
+  "name": "Téléphone portable",
+  "type": "item",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_id": "aYIIPIbt6nuscVWE",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "",
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!aYIIPIbt6nuscVWE"
+}

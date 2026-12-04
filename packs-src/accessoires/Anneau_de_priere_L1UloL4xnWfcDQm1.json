@@ -1,0 +1,37 @@
+{
+  "name": "Anneau de prière",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/ring-cabochon-engraved-gold-orange.webp",
+  "effects": [],
+  "_id": "L1UloL4xnWfcDQm1",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "finger",
+    "qty": 1,
+    "qtymax": null,
+    "price": 20,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "jewel"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!L1UloL4xnWfcDQm1"
+}

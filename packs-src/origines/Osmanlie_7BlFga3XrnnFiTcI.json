@@ -1,0 +1,50 @@
+{
+  "_id": "7BlFga3XrnnFiTcI",
+  "name": "Osmanlie",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Pays situ&eacute; au levant de Varna et s&eacute;par&eacute; de la civilisation par un mur long de plusieurs centaines de kilom&egrave;tres. </span></p>\n<p><span class=\"fontstyle0\">&Eacute;galement appel&eacute; le &laquo; sombre pays&raquo;, on raconte que des cr&eacute;atures fabuleuses y vivent.</span> </p>",
+    "source": "",
+    "key": "osmanlie",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "p9SS8FmMlFQxTK8D",
+        "name": "Osmanlien",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 500000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue de l'Osmanlie.</p>",
+          "source": "",
+          "key": "osmanlien",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!7BlFga3XrnnFiTcI"
+}

@@ -1,0 +1,168 @@
+@use "../utils/colors";
+@use "../utils/mixins";
+
+.currencies {
+  //box-shadow: 0 4px 3px -3px gray;
+  margin: 0 0 5px 0;
+  padding: 5px;
+}
+
+.inventory-list:before,
+.inventory-list:after {
+    content: ".";    
+    display: block;    
+    height: 0;    
+    overflow: hidden; 
+}
+.inventory-list:after { clear: both; }
+
+.inventory-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 5px;
+  scrollbar-width: thin;
+  color: colors.$colorTan;
+
+  // Inventory Item
+  .item {
+    line-height: 25px;
+    max-height: 25px;
+    padding: 0 2px; // to align with the header border
+    border-bottom: 1px solid colors.$colorFaint;
+    &:last-child { border-bottom: none; }
+
+    // Item Header Name
+    .item-name {
+      cursor: pointer;
+      max-height: 25px;
+      overflow: hidden;
+
+      .item-image {
+        flex: 0 0 22px;
+        background-size: 22px;
+        margin-right: 5px;
+        padding: 1px;
+      }
+
+      h4 {
+        margin: 0;
+        white-space: nowrap;
+        overflow-x: hidden;
+        @include mixins.ellipsis;
+      }
+
+      i.attuned {
+        color: colors.$colorTan;
+      }
+    }
+
+    // Item uses
+    .item-uses input {
+      width: 24px;
+      text-align: center;
+    }
+
+    // Item Dropdown Properties
+    .item-properties {
+      margin-top: 3px;
+    }
+
+    // Charged
+    .item-recharge {
+      flex: 0 0 80px;
+      text-align: right;
+      font-size: 11px;
+      color: colors.$colorTan;
+      white-space: nowrap;
+    }
+  }
+
+  // Inventory Header
+  .inventory-header {
+    margin-top: 2px;
+    padding: 0;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.05);
+    border: colors.$borderGroove;
+    font-weight: bold;
+    line-height: 14px;
+    min-height: 30px;
+
+    h3 {
+      margin: 0 0 0 0;
+      padding-left: 5px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  }
+
+  // Item names
+  .item-name {
+    //color: $colorOlive;
+    color: colors.$c-black;
+    border-right: 1px solid colors.$colorFaint;
+
+    .item-category{
+      text-align: left;
+      padding-right: 5px;
+      font-weight: 100;
+    }
+  }
+
+  // Item Detail Sections
+  .item-detail {
+    flex: 0 0 80px;
+    font-size: 12px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    //color: $colorTan;
+    color: colors.$c-black;
+    text-align: center;
+    border-right: 1px solid colors.$colorFaint;
+    word-break: break-word;
+    white-space: nowrap;
+    overflow: hidden;
+    max-height: 25px;
+
+    &:last-child { border-right: none; }
+    &.item-action {flex: 0 0 100px}
+  }
+
+  .item-weight {
+    flex: 0 0 60px;
+    border-left: 1px solid colors.$colorFaint;
+    border-right: 1px solid colors.$colorFaint;
+  }
+
+  .item-list {
+    list-style: none;
+    padding: 0;
+    margin:0;
+  }
+
+  // Item Control Buttons
+  .item-controls {
+    flex: 0 0 60px;
+    @include mixins.flexrow;
+    justify-content: center;
+    max-height: 25px;
+    .item-control {
+      margin-top: 6px;
+    }
+    a {
+      flex: 0 0 22px;
+      font-size: 12px;
+      text-align: center;
+      color: colors.$c-black;
+    }
+  }
+
+  // Item Dropdown Summary
+  .item-summary {
+    flex: 0 0 100%;
+    font-size: 12px;
+    line-height: 16px;
+    padding: 0.25em 0.5em;
+    border-top: 1px solid colors.$colorFaint;
+  }
+}

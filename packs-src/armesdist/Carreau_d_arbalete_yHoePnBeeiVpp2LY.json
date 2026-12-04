@@ -1,0 +1,37 @@
+{
+  "name": "Carreau d'arbalète",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/ArmesDistances/arrow-broadhead-white.webp",
+  "effects": [],
+  "_id": "yHoePnBeeiVpp2LY",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 10,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "ammunition"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!yHoePnBeeiVpp2LY"
+}

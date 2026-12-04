@@ -1,0 +1,23 @@
+{
+  "name": "Résistance au froid",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "A3KOHIUdsN3SExdJ",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ne subissez aucune blessure li&eacute;e au froid, m&ecirc;me en cas de temp&ecirc;te de glace</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!A3KOHIUdsN3SExdJ"
+}

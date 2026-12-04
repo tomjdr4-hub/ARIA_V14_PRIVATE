@@ -1,0 +1,38 @@
+{
+  "name": "Ordinateur portable",
+  "type": "item",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_id": "vmkpIirWsR64UoMX",
+  "system": {
+    "description": null,
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "1d6",
+    "hands": 1,
+    "range": "100",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "trapping"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!vmkpIirWsR64UoMX"
+}

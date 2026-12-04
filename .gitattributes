@@ -1,0 +1,11 @@
+* text=auto eol=lf
+packs/** binary
+packs-legacy/** -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.gif binary
+*.psd binary
+*.otf binary
+*.ttf binary
+*.woff2 binary

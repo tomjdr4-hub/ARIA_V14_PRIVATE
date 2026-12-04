@@ -1,0 +1,23 @@
+{
+  "name": "Armes à feu",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "uIbWoYGteran7rFP",
+  "system": {
+    "description": "<p>Permet d&rsquo;utiliser des armes &agrave; feu (pistolet, fusil&hellip;). La m&ecirc;me comp&eacute;tence est utilis&eacute;e pour toutes les armes &agrave; feu mais le MJ peut imposer un malus de -10 % s&rsquo;il estime l&rsquo;arme employ&eacute;e trop exotique pour le personnage.</p>",
+    "source": "ARIA",
+    "key": "combat-a-distance",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!uIbWoYGteran7rFP"
+}

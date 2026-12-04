@@ -1,0 +1,23 @@
+{
+  "name": "Créature mécanique",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "nl4nYVRDlmIwg0jN",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ne regagnez pas de Points de Vie naturellement et vous ne pouvez pas recevoir de soins par le biais de la comp&eacute;tence Soigner</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!nl4nYVRDlmIwg0jN"
+}

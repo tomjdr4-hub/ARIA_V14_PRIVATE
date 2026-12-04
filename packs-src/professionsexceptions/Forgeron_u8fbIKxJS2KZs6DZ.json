@@ -1,0 +1,41 @@
+{
+  "_id": "u8fbIKxJS2KZs6DZ",
+  "name": "Forgeron",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "forgeron",
+    "competences": [
+      {
+        "_id": "rl8T7iw7QxOv7mTh",
+        "name": "Ebulition cérébrale",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Une fois par sc&eacute;nario, le joueur peut demander au meneur de jeu de lui fournir un d&eacute;but d&rsquo;explication logique et v&eacute;ridique &agrave; partir d&rsquo;indices connus du personnage</span> </p>",
+          "source": "",
+          "key": "ebulition-cerebrale",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!u8fbIKxJS2KZs6DZ"
+}

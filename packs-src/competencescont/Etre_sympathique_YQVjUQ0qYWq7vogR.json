@@ -1,0 +1,23 @@
+{
+  "name": "Être sympathique",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "YQVjUQ0qYWq7vogR",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">on peut &ecirc;tre flic et ne pas forc&eacute;ment tirer la tronche. Avec cette comp&eacute;tence, vous pourrez vous mettre plus facilement votre auditoire dans la poche. Vous serez toujours flic mais un flic avec le sourire, ce qui ouvre beaucoup plus de portes et surtout, d&eacute;lie les langues</span> </p>",
+    "source": "ARIA",
+    "key": "connaissance-des-secrets",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!YQVjUQ0qYWq7vogR"
+}

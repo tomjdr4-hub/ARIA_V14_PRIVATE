@@ -1,0 +1,41 @@
+{
+  "_id": "F2uyH5auUeyWe3eN",
+  "name": "Négociatrice",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "negociatrice",
+    "competences": [
+      {
+        "_id": "7TKg1UyTboWXBlA7",
+        "name": "Faveur inopinée",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous pouvez vous rappeler au bon souvenir d&rsquo;un PNJ et obtenir de lui une faveur qu&rsquo;il lui doit en &eacute;change de services pass&eacute;s. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez faire appel &agrave; ce talent que dix fois durant toute la campagne. </span></p>\n<p><span class=\"fontstyle0\">Le joueur jette 1d100. </span></p>\n<p><span class=\"fontstyle0\">De 01 &agrave; 50, la faveur est b&eacute;nigne, sans risque pour le PNJ. </span></p>\n<p><span class=\"fontstyle0\">De 51 &agrave; 90, la faveur est plus importante et le PNJ peut s&rsquo;impliquer plus directement si besoin.</span></p>\n<p><span class=\"fontstyle0\">De 91 &agrave; 00, il s&rsquo;agit d&rsquo;une faveur majeure, mais qui n&rsquo;implique pas la mort du PNJ ou de ses proches</span></p>",
+          "source": "",
+          "key": "faveur-inopinee",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!F2uyH5auUeyWe3eN"
+}

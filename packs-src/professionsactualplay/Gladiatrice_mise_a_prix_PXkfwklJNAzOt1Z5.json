@@ -1,0 +1,66 @@
+{
+  "_id": "PXkfwklJNAzOt1Z5",
+  "name": "Gladiatrice mise à prix",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "gladiatrice-mise-a-prix",
+    "competences": [
+      {
+        "name": "Encouragement",
+        "type": "competence",
+        "folder": null,
+        "sort": 200001,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "_id": "5OCRpAWxOXFIU0kY",
+        "system": {
+          "description": "<p class=\"MsoListParagraph\" style=\"text-align: justify; text-indent: -18.0pt; mso-list: l0 level1 lfo1;\"><!-- [if !supportLists]--><span style=\"font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol;\"><span style=\"mso-list: Ignore;\">&middot;<span style=\"font: 7.0pt 'Times New Roman';\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;U</span></span></span>ne fois par jour, si r&eacute;ussite - accorde +20% &agrave; un alli&eacute; le temps d'un jet de d&eacute;.</p>",
+          "source": "",
+          "key": "encouragement",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 75
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "name": "Un jour sans fin",
+        "type": "competence",
+        "folder": null,
+        "sort": 400001,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "_id": "nkdErndmG1Xsb1Z3",
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Votre personnage a d&eacute;j&agrave; fait la campagne d&rsquo;ARIA une premi&egrave;re fois et en conna&icirc;t une part des rouages. </span></p>\n<p><span class=\"fontstyle0\">Vous pouvez utiliser les &eacute;pisodes d&rsquo;actual play de la campagne pour vous rappeler les<br />cons&eacute;quences de situations ant&eacute;rieures.</span></p>\n<p><span class=\"fontstyle0\">Certain&middot;e&middot;s parleront de triche ou de blanchiment d&rsquo;information mais, pour vous, c&rsquo;est<br />juste le prix de la c&eacute;l&eacute;brit&eacute;. </span></p>\n<p><span class=\"fontstyle0\">Cette comp&eacute;tence ne fonctionne que si vous r&eacute;pondez &agrave; toutes les demandes des PNJ concernant des autographes, d&eacute;dicaces, signatures et autres interviews li&eacute;es &agrave; votre carrure de people r&ocirc;liste</span></p>",
+          "source": "",
+          "key": "un-jour-sans-fin",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!PXkfwklJNAzOt1Z5"
+}

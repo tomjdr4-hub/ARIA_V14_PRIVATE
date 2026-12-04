@@ -1,0 +1,23 @@
+{
+  "name": "Adaptation",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "NuESEqGkusb8pfoU",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Versant intellectuel de la comp&eacute;tence Survie, Adaptation permet de deviner si une plante est comestible, une atmosph&egrave;re respirable, un liquide potable, et ce sans disposer du mat&eacute;riel d&rsquo;analyse n&eacute;cessaire, et plus g&eacute;n&eacute;ralement de deviner des choses &agrave; partir d&rsquo;informations qui ne sont pas consciemment connues&hellip; Un peu comme un sixi&egrave;me sens ou une capacit&eacute; psychique inconnue (mais la science a prouv&eacute; que cela n&rsquo;existait pas, n&rsquo;est-ce pas&thinsp;?).</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "END",
+    "link2": "INTU",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!NuESEqGkusb8pfoU"
+}

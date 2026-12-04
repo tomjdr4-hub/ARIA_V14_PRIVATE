@@ -1,0 +1,22 @@
+{
+  "name": "Droit",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "18epKL4A9b7aOKEN",
+  "system": {
+    "description": "<p>Vous donne accès aux usages administratifs et judiciaires des royaumes que vous traversez. Vous savez ainsi ce qui est illégal ou non et la peine encourue pour les différents crimes et délits. </p>",
+    "source": "ARIA",
+    "key": "droit",
+    "language": false,
+    "link1": "INT",
+    "link2": "CHA",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!18epKL4A9b7aOKEN",
+  "effects": []
+}

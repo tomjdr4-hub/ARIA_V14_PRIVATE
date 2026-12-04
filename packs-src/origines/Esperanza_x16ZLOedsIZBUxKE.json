@@ -1,0 +1,55 @@
+{
+  "_id": "x16ZLOedsIZBUxKE",
+  "name": "Esperanza",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Ile de pirates &agrave; mi-chemin entre Aqabah et Altabianca, perp&eacute;tuellement dissimul&eacute;e par un voile de brume</span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "esperanza",
+    "bonuses": {
+      "str": -2,
+      "dex": 2,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "DnCQo7n09ncuUgsj",
+        "name": "Esperan",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 1000000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Dialecte de l'ile d'Esperanza.</p>",
+          "source": "",
+          "key": "esperan",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!x16ZLOedsIZBUxKE"
+}

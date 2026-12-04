@@ -1,0 +1,42 @@
+{
+  "name": "Arc",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/ArmesDistances/shortbow-leather.webp",
+  "effects": [],
+  "_id": "v8MYCFXBs58OoGBL",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "2",
+    "range": "150m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1700,
+    "dmgBase": "1d6",
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": [
+        true,
+        true
+      ],
+      "2h": true
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!v8MYCFXBs58OoGBL"
+}

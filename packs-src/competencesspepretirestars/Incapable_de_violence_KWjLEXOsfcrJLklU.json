@@ -1,0 +1,23 @@
+{
+  "name": "Incapable de violence",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "KWjLEXOsfcrJLklU",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes incapable de violence et en supportez difficilement la vue. En cas de combat, vous ne pouvez que fuir, vous rendre ou, bien que cela vous soit tr&egrave;s p&eacute;nible, vous tenir en retrait.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!KWjLEXOsfcrJLklU"
+}

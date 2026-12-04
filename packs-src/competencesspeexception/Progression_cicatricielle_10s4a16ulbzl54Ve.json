@@ -1,0 +1,23 @@
+{
+  "name": "Progression cicatricielle",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "10s4a16ulbzl54Ve",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">&Agrave; tout moment, vous pouvez vous entailler la main d&rsquo;une croix et choisir combien de points de vie vous perdez suite &agrave; cette incision. </span></p>\n<p><span class=\"fontstyle0\">Toutes vos comp&eacute;tences augmentent alors de ce montant pour toute l&rsquo;heure qui suit</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!10s4a16ulbzl54Ve"
+}

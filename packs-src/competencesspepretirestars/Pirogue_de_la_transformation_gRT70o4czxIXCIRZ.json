@@ -1,0 +1,23 @@
+{
+  "name": "Pirogue de la transformation",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "gRT70o4czxIXCIRZ",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez respirer sous l&rsquo;eau et tol&eacute;rer de grandes pressions.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!gRT70o4czxIXCIRZ"
+}

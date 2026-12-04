@@ -1,0 +1,23 @@
+{
+  "name": "Carredas",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "f6mi32f0LXPDqavB",
+  "system": {
+    "description": "<p>Langue ancienne utilis&eacute; par les magiciens (prononcer \"Carr&eacute; d'as\" en r&eacute;f&eacute;rence a la noble magie).</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!f6mi32f0LXPDqavB"
+}

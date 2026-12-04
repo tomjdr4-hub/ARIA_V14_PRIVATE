@@ -1,0 +1,23 @@
+{
+  "name": "Survie",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "ojBWhAPYhRrSmxBX",
+  "system": {
+    "description": "<p>Mélange de sens de l’orientation, de repérage aux étoiles et de débrouillardise, cette compétence vous permet de vous accommoder des lieux que vous ne connaissez pas. Elle est notamment employée pour déterminer si vous trouvez de quoi subvenir à vos besoins en milieu sauvage. </p>",
+    "source": "ARIA",
+    "key": "survie",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ojBWhAPYhRrSmxBX"
+}

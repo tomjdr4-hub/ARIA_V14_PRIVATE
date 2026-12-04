@@ -1,0 +1,23 @@
+{
+  "name": "Affinité magique",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "88TTA2neBvmfUMaj",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Apr&egrave;s tout &eacute;chec li&eacute; &agrave; la magie, Elhana peut tenter un jet sous Affinit&eacute; magique. </span></p>\n<p><span class=\"fontstyle0\">Le r&eacute;sultat de ce jet remplace l&rsquo;&eacute;chec magique pr&eacute;c&eacute;dent.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!88TTA2neBvmfUMaj"
+}

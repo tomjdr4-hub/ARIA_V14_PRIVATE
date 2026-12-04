@@ -1,0 +1,31 @@
+{
+  "_id": "qEkfGRVry9QzL2Zh",
+  "name": "Wandermere",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Wandermere est la troisi&egrave;me ville la plus prosp&egrave;re du royaume apr&egrave;s Aria et Rideau. </span></p>\n<p><span class=\"fontstyle0\">Son &eacute;conomie florissante repose principalement sur les &laquo; Larmes de la<br />navigatrice &raquo;, un vin assembl&eacute; &agrave; partir des c&eacute;pages de plusieurs producteurs. </span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "wandermere",
+    "bonuses": {
+      "str": -2,
+      "dex": 2,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!qEkfGRVry9QzL2Zh"
+}

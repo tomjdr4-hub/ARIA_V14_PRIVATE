@@ -1,0 +1,37 @@
+{
+  "name": "Cuir et métal",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armures/breastplate-layered-leather-studded-black.webp",
+  "effects": [],
+  "_id": "meqWPpdLPqnAWKYT",
+  "system": {
+    "description": "",
+    "source": "N.C.",
+    "defBase": 4,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "chest",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1800,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": true,
+      "2h": false
+    },
+    "subtype": "armor"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!meqWPpdLPqnAWKYT"
+}

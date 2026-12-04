@@ -1,0 +1,23 @@
+{
+  "name": "Knigien",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "0WNZ3O7Lggzhvt9N",
+  "system": {
+    "description": "<p>Langue parl&eacute;e &agrave; Kniga</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0WNZ3O7Lggzhvt9N"
+}

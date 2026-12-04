@@ -1,0 +1,41 @@
+{
+  "_id": "6P594WzgygywZfhV",
+  "name": "Filet",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/net.jpg",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 700,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false,
+      "spell": false,
+      "effects": false,
+      "tailored": false
+    },
+    "subtype": "trapping",
+    "rarity": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!6P594WzgygywZfhV"
+}

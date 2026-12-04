@@ -1,0 +1,60 @@
+{
+  "_id": "LPudmuENmCV7QI1D",
+  "name": "Javelot",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/javelin.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "1",
+    "range": "Force x 3m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": 10,
+    "price": 300,
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": [
+        true,
+        true
+      ],
+      "2h": true,
+      "spell": true,
+      "effects": false,
+      "tailored": false,
+      "bashing": false,
+      "13strmin": false,
+      "bow": false,
+      "crossbow": false,
+      "powder": false,
+      "throwing": false,
+      "sling": false,
+      "reloadable": false
+    },
+    "subtype": "ranged",
+    "rarity": "",
+    "dmgBase": "1d6+1",
+    "dmgStat": "",
+    "dmgBonus": 0,
+    "skill": "@attacks.melee.mod",
+    "skillBonus": 0,
+    "critrange": "",
+    "competence": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!LPudmuENmCV7QI1D"
+}

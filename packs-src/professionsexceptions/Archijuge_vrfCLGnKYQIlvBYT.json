@@ -1,0 +1,41 @@
+{
+  "_id": "vrfCLGnKYQIlvBYT",
+  "name": "Archijuge",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "archijuge",
+    "competences": [
+      {
+        "_id": "4DAeCcyiH8XBaqHi",
+        "name": "Au rapport, chef!",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">En r&eacute;ussissant un jet sous cette comp&eacute;tence, vous pouvez r&eacute;quisitionner 1d10+1 hommes de main pour mener une action quelconque en rapport avec la Justice. </span></p>\n<p><span class=\"fontstyle0\">Ces PNJ ont 50 % dans toutes leurs comp&eacute;tences. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez proc&eacute;der de la sorte qu&rsquo;une seule fois par ville, ou lorsque plusieurs mois se sont &eacute;coul&eacute;s entre les deux demandes.</span></p>",
+          "source": "",
+          "key": "au-rapport-chef",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!vrfCLGnKYQIlvBYT"
+}

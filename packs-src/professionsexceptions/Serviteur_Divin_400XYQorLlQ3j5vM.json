@@ -1,0 +1,62 @@
+{
+  "_id": "400XYQorLlQ3j5vM",
+  "name": "Serviteur Divin",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "serviteur-divin",
+    "competences": [
+      {
+        "_id": "76OuSCO42DKvts2N",
+        "name": "Modélisation",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "modelisation",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "UELk849Ae4ZYpo7s",
+        "name": "Retour à la case départ",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous disposez &agrave; nouveau d&rsquo;un jeu de cartes complet</span></p>",
+          "source": "",
+          "key": "retour-a-la-case-depart",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!400XYQorLlQ3j5vM"
+}

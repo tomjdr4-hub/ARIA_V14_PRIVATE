@@ -1,0 +1,41 @@
+{
+  "_id": "aap3UB47XWg9ZYUD",
+  "name": "Noble",
+  "type": "profession",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "key": "noble",
+    "competences": [
+      {
+        "_id": "e4oXzVIfNMEmyDIF",
+        "name": "Mécènes peu regardants",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes dou&eacute; pour trouver des financements incongrus mais de confiance. </span></p>\n<p><span class=\"fontstyle0\">Vous pouvez lever des fonds de la sorte jusqu&rsquo;&agrave; dix fois durant la campagne, pour un investissement maximal &eacute;gal &agrave; chaque fois au co&ucirc;t d&rsquo;un petit navire de commerce</span></p>",
+          "source": "",
+          "key": "mecenes-peu-regardants",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!aap3UB47XWg9ZYUD"
+}

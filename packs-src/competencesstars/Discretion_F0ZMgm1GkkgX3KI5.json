@@ -1,0 +1,23 @@
+{
+  "name": "Discrétion",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "F0ZMgm1GkkgX3KI5",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Utilis&eacute;e lorsque vous devez vous faire oublier, vous cacher, ne pas vous faire remarquer. Dans </span><span class=\"fontstyle2\">S.T.A.R.S</span><span class=\"fontstyle0\">, cette comp&eacute;tence ne permet pas de se d&eacute;guiser, car, quel que soit le mat&eacute;riel disponible, se faire passer pour un alien est irr&eacute;alisable. Dans le cadre d&rsquo;une filature ou d&rsquo;une poursuite, la comp&eacute;tence Discr&eacute;tion du suiveur s&rsquo;oppose &agrave; la comp&eacute;tence Observer du suivi.</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "INTU",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!F0ZMgm1GkkgX3KI5"
+}

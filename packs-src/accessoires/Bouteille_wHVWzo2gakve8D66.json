@@ -1,0 +1,37 @@
+{
+  "name": "Bouteille",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/vase-009.webp",
+  "effects": [],
+  "_id": "wHVWzo2gakve8D66",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 35,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "trapping"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!wHVWzo2gakve8D66"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Pilote",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "sTpOZNVyc6y7V7LK",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Pilote de chasse de l&rsquo;US Air Force, sp&eacute;cialiste des prototypes, vous &ecirc;tes sans peur, limite suicidaire, toujours pr&ecirc;te &agrave; relever un d&eacute;fi.<br />Vous &ecirc;tes devenue pilote de navette spatiale et vous avez d&eacute;j&agrave; fait deux exp&eacute;ditions et deux arrimages aupr&egrave;s de l&rsquo;ISS</span></p>",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!sTpOZNVyc6y7V7LK"
+}

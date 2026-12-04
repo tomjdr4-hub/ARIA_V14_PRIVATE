@@ -1,0 +1,22 @@
+{
+  "name": "Discrétion",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "0pjDZv8LrzKtbf1o",
+  "system": {
+    "description": "<p>Utilisée lorsque vous devez vous déguiser ou vous faire oublier dans l’endroit où vous vous trouvez/rendez. En disposant du matériel adéquat pour vous déguiser, vous pouvez même prendre l’apparence de quelqu’un en particulier si vous réussissez votre jet avec un malus de -20 %. Dans le cadre d’une filature ou d’une poursuite, votre Discrétion s’opposera à la Perception de votre adversaire. </p>",
+    "source": "ARIA",
+    "key": "discretion",
+    "language": false,
+    "link1": "DEX",
+    "link2": "CHA",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0pjDZv8LrzKtbf1o",
+  "effects": []
+}

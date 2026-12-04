@@ -1,0 +1,22 @@
+{
+  "name": "Piloter",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "1uoqwWFoPe36SgQc",
+  "system": {
+    "description": "<p>Qu’il s’agisse de monter un cheval, de conduire les étranges machines de Kniga voire de mener un navire, cette compétence vous permet de diriger et/ou manœuvrer tout moyen de locomotion (animal, végétal, mécanique, autre…). La présence de plusieurs personnes sur les grands navires est toujours nécessaire.</p>",
+    "source": "ARIA",
+    "key": "piloter",
+    "language": false,
+    "link1": "DEX",
+    "link2": "END",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1uoqwWFoPe36SgQc",
+  "effects": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Pantalon",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Vetements/skirth-cloth-tasset-pink.webp",
+  "effects": [],
+  "_id": "FBvhFC2U7eYKl01k",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "legs",
+    "qty": 1,
+    "qtymax": null,
+    "price": 30,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "cloath"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!FBvhFC2U7eYKl01k"
+}

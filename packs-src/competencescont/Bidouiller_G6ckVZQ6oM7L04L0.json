@@ -1,0 +1,23 @@
+{
+  "name": "Bidouiller",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "G6ckVZQ6oM7L04L0",
+  "system": {
+    "description": "<p>Permet de fabriquer des objets manuellement, pour peu que l’on dispose du matériel et des outils nécessaires.</p>",
+    "source": "ARIA",
+    "key": "artisanat--construire",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!G6ckVZQ6oM7L04L0"
+}

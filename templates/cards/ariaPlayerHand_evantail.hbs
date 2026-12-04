@@ -1,0 +1,28 @@
+<div class="aria-hand">
+	<div class="flexrow">
+		<h2 class="areaTitles">
+			<a class="card-control rollable" title="Pioche" data-action="drawCard">
+				Piocher une Carte
+				<i class="fas fa-plus"></i>
+			</a>
+		</h2>
+	</div>
+	<div id="handedCards">
+		<ol class="cards ariaCards" data-cards>
+			{{#each cards as |card|}}
+			<li class="card flexrow" data-card-id="{{card.id}}">
+				<img class="card-face" src="{{card.img}}" alt="{{card.name}}" height="48" data-action="focusCard">
+
+				<div class="aria-card-controls flexcol">
+					<a class="card-control aria-card-controls-button" title="Jouer" data-action="playCard">
+						<i class="fas fa-play-circle" style="color:white"></i>
+					</a>
+					<a class="card-control aria-card-controls-button" title="Défausser" data-action="discardCard">
+						<i class="fas fa-inbox" style="color:white"></i>
+					</a>
+				</div>
+			</li>
+			{{/each}}
+		</ol>
+	</div>
+</div>

@@ -1,0 +1,78 @@
+@use "../utils/colors";
+
+.chat-card {
+  font-style: normal;
+  font-size: 14px;
+
+  .card-header {
+    padding: 3px 0;
+    border-top: 2px groove #FFF;
+    border-bottom: 2px groove #FFF;
+
+    img {
+      margin-right: 5px;
+      display: block;
+      max-width:64px;
+      max-height:128px;
+      width: auto;
+      height: auto;
+    }
+
+    .item-img{
+      max-width:64px;
+      max-height:64px;
+      margin-right: 5px;
+      margin-left: 5px;
+    }
+
+    .item-name{
+      line-height: 48px;
+    }
+
+    h3 {
+      flex: 1;
+      margin: 0;
+    }
+
+    h2{
+      max-height: 27px;
+    }
+
+    .mini{ 
+      font-size: .4em;
+    }
+
+    .damage{
+      color: colors.$colorDamage;
+      font-weight: bold;
+    }
+    .dice-title-card{
+      font-size: 1.2em;
+      border-bottom: 0;
+    }
+    .critical{
+      color: colors.$colorCritical;
+      font-weight: bold;
+    }
+    .fumble{
+      color: colors.$colorFumble;
+      font-weight: bold;
+    }
+    .success{
+      color: colors.$colorSuccess;
+      font-weight: bold;
+    }
+    .failure{
+      color: colors.$colorFailure;
+      font-weight: bold;
+    }
+    .roll{
+      color: colors.$colorRoll;
+      font-weight: bold;
+    }
+  }
+}
+
+.chat-message.message-header.message-sender {
+  color:red;
+}

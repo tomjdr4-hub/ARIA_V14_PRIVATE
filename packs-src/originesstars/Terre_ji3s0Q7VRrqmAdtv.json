@@ -1,0 +1,26 @@
+{
+  "name": "Terre",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "_id": "ji3s0Q7VRrqmAdtv",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ji3s0Q7VRrqmAdtv"
+}

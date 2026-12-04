@@ -1,0 +1,62 @@
+{
+  "_id": "wqVHYXe8iiQjkcc0",
+  "name": "Mage figuratif",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "mage-figuratif",
+    "competences": [
+      {
+        "_id": "76OuSCO42DKvts2N",
+        "name": "Modélisation",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "modelisation",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "yM9T0P9ZWvoEWAhj",
+        "name": "Insensibilité tellurique",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous n&rsquo;&ecirc;tes pas soumis aux restrictions g&eacute;ographiques li&eacute;es &agrave; l&rsquo;utilisation de la magie</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+          "source": "",
+          "key": "insensibilite-tellurique",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!wqVHYXe8iiQjkcc0"
+}

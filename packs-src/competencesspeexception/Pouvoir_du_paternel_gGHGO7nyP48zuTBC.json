@@ -1,0 +1,23 @@
+{
+  "name": "Pouvoir du paternel",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "gGHGO7nyP48zuTBC",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Votre p&egrave;re est tenu en haute estime et sa r&eacute;putation vous prot&egrave;ge. </span></p>\n<p><span class=\"fontstyle0\">Vous pouvez vous tirer de n&rsquo;importe quel faux pas social en faisant appel &agrave; sa r&eacute;putation. </span></p>\n<p><span class=\"fontstyle0\">Cette capacit&eacute; n&rsquo;est valable que dix fois au cours de la campagne</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!gGHGO7nyP48zuTBC"
+}

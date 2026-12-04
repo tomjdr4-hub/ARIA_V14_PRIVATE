@@ -1,0 +1,23 @@
+{
+  "name": "Petite créature",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "6CU5QLTpr2AjWasZ",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Livrer un combat contre une cr&eacute;ature plus grande que vous &ndash; et presque tout le monde est plus grand que vous &ndash; r&eacute;clame un test de Garder son calme. En cas d&rsquo;&eacute;chec vous fuyez ou vous vous rendez</span> &nbsp;</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!6CU5QLTpr2AjWasZ"
+}

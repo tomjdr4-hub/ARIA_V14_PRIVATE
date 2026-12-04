@@ -1,0 +1,23 @@
+{
+  "name": "Incapable de mentir",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "g8XBaADbKUEYUW4X",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ne pouvez pas concevoir le mensonge. Face &agrave; un mensonge patent, vous pouvez au mieux consid&eacute;rer que votre interlocuteur se trompe.<br />Vous &ecirc;tes bien entendu incapable de prof&eacute;rer un mensonge, sinon par omission.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!g8XBaADbKUEYUW4X"
+}

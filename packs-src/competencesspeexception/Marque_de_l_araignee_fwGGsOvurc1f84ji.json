@@ -1,0 +1,23 @@
+{
+  "name": "Marque de l'araignée",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "fwGGsOvurc1f84ji",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ma&icirc;trisez intuitivement des bribes de la magie de la mort. </span></p>\n<p><span class=\"fontstyle0\">Si vous r&eacute;ussissez un jet sous 10 %, vous pouvez lancer le sort Demander un conseil aux esprits. </span></p>\n<p><span class=\"fontstyle0\">En cas de succ&egrave;s, vous faites appel &agrave; la communaut&eacute; des &acirc;mes d&eacute;funtes, qui vous r&eacute;pondent collectivement. </span></p>\n<p><span class=\"fontstyle0\">Vous seul &ecirc;tes en mesure de voir les esprits qui vous entourent, les autres personnes ne ressentant qu&rsquo;une aura oppressante. </span></p>\n<p><span class=\"fontstyle0\">Les esprits ne vous soufflent jamais une solution directement mais orientent correctement vos choix possibles</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!fwGGsOvurc1f84ji"
+}

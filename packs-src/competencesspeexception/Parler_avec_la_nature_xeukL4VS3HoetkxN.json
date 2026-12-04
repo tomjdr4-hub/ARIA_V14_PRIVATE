@@ -1,0 +1,23 @@
+{
+  "name": "Parler avec la nature",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "xeukL4VS3HoetkxN",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Cette magie permet &agrave; Harpokhrat d&rsquo;&eacute;couter des informations sur ce qu&rsquo;il s&rsquo;est pass&eacute; dans la zone o&ugrave; il se trouve. </span></p>\n<p><span class=\"fontstyle0\">En cas de succ&egrave;s critique, il peut m&ecirc;me &laquo; demander &raquo; &agrave; la nature de se modifier &ndash; un cours d&rsquo;eau s&rsquo;apaise, une montagne laisse ouvrir une grotte&hellip;</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 80
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!xeukL4VS3HoetkxN"
+}

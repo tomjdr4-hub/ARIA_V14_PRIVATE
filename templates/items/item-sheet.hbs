@@ -1,0 +1,49 @@
+<div class="aria-form">
+    {{#if (isAriaTypeSetting "aria")}}
+    <div class="wrap aria-bg-std">
+    {{/if}}
+    {{#if (isAriaTypeSetting "stars")}}
+    <div class="wrap aria-bg-stars">
+    {{/if}}
+    {{#if (isAriaTypeSetting "contemporain")}}
+    <div class="wrap aria-bg-modern">
+    {{/if}}   
+        <header class="sheet-header flexrow header-background no-wrap">
+            <img class="profession" src="{{item.img}}" title="{{item.name}}" data-edit="img" data-action="editImage">
+            <div class="header-details flexrow">
+                <h1 class="charname">
+                    <input name="name" type="text" value="{{item.name}}" placeholder="Item Name"/>
+                </h1>
+                <div class="item-subtitle">
+                    <h4 class="item-type">{{localize (concat "ARIA.category." item.type)}}</h4>
+                    <span class="item-status">
+                        {{#if item.system.subtype}}
+                            {{localize (concat "ARIA.category." item.system.subtype)}}
+                        {{/if}}
+                    </span>
+                </div>
+            </div>
+        </header>
+        {{!-- Sheet Body --}}
+        <section class="sheet-body">
+            <div class="form-header">{{localize "ARIA.details.description"}}</div>
+            <div class="flexrow description">
+                <prose-mirror class="editor" name="system.description" toggled value="{{system.description}}" data-document-uuid="{{document.uuid}}" {{#unless editable}}disabled{{/unless}}>{{{descriptionHTML}}}</prose-mirror>
+            </div>
+            <div class="details">
+                {{#if (equals item.type "item")}}
+                    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/item-details.hbs"}}
+                {{/if}}
+                {{#if (equals item.type "competence")}}
+                    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/competence-details.hbs"}}
+                {{/if}}
+                {{#if (equals item.type "profession")}}
+                    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/profession-details.hbs"}}
+                {{/if}}
+                {{#if (equals item.type "origine")}}
+                    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/origines-details.hbs"}}
+                {{/if}}
+            </div>
+        </section>
+    </div>
+</div>

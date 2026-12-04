@@ -1,0 +1,23 @@
+{
+  "name": "Relations louches",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "q2AqPaCvtxFEijeq",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">pour bien repr&eacute;senter la Loi, vous devez parfois vous acoquiner avec des gens peu recommandables, pour lesquels vous pouvez fermer les yeux sur ce qui ne concerne pas votre enqu&ecirc;te en &eacute;change d&rsquo;informations et de tuyaux.<br />Cette comp&eacute;tence repr&eacute;sente votre expertise et l&rsquo;&eacute;tendue de votre r&eacute;seau oscillant entre le gris clair et le gris fonc&eacute;</span></p>",
+    "source": "ARIA",
+    "key": "esquiver",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!q2AqPaCvtxFEijeq"
+}

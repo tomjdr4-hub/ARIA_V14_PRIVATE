@@ -1,0 +1,469 @@
+{
+  "id": "ARIA_V14_PRIVATE",
+  "title": "ARIA_V14_PRIVATE",
+  "description": "<p>Système Foundry VTT v14 pour Aria (Game of Rôles), le jeu de rôle de FibreTigre édité par Elder Craft. Adaptation privée pour Foundry VTT v14 du système « aria » de Dilomos.</p>",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.364",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Dilomos",
+      "url": "https://github.com/Dilomos/aria_foundryvtt/",
+      "flags": {}
+    },
+    {
+      "name": "tomjdr4-hub",
+      "url": "https://github.com/tomjdr4-hub",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "module/aria.js",
+    "module/hooks/hotbar-drop.js"
+  ],
+  "styles": [
+    "css/aria.css",
+    "css/cards.css"
+  ],
+  "packs": [
+    {
+      "name": "cartesmagiquesdaria",
+      "label": "Cartes magiques d'Aria",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/cartesmagiquesdaria",
+      "type": "Cards",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competences",
+      "label": "Compétences",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competences",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competencesspepretire",
+      "label": "Compétences spéciales prétirés",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competencesspepretire",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competencesspeexception",
+      "label": "Compétences spéciales exceptions",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competencesspeexception",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "accessoires",
+      "label": "Accessoires",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/accessoires",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "arme",
+      "label": "Armes",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/arme",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "armesdist",
+      "label": "Armes à distance",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/armesdist",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "armure",
+      "label": "Armures",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/armure",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "vetement",
+      "label": "Vêtements",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/vetement",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "nourriture",
+      "label": "Nourriture",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/nourriture",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "deplacement",
+      "label": "Déplacements",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/deplacement",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "monnaie",
+      "label": "Monnaie",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/monnaie",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "professions",
+      "label": "Professions",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/professions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "professionsactualplay",
+      "label": "Professions de l'Actual Play",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/professionsactualplay",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "professionsexceptions",
+      "label": "Professions des personnages d'exception",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/professionsexceptions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "origines",
+      "label": "Origines",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/origines",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "langues",
+      "label": "Langues",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/langues",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competencesstars",
+      "label": "Compétences Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competencesstars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competencesspepretirestars",
+      "label": "Compétences spéciales prétirés Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competencesspepretirestars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "competencescont",
+      "label": "Compétences Contemporaines",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/competencescont",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "objetscont",
+      "label": "Objets Contemporains",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/objetscont",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "objetsstars",
+      "label": "Objets Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/objetsstars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "professionscont",
+      "label": "Professions Contemporaines",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/professionscont",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "professionsstars",
+      "label": "Professions Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/professionsstars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "originescont",
+      "label": "Origines Contemporaines",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/originescont",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "originesstars",
+      "label": "Origines Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/originesstars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "languescont",
+      "label": "Langues Contemporaines",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/languescont",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "languesstars",
+      "label": "Langues Stars",
+      "system": "ARIA_V14_PRIVATE",
+      "path": "packs/languesstars",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Aria",
+      "sorting": "m",
+      "color": "#f9b216",
+      "packs": [
+        "origines",
+        "langues"
+      ],
+      "folders": [
+        {
+          "name": "Compétences",
+          "sorting": "m",
+          "color": "#c68e12",
+          "packs": [
+            "competences",
+            "competencesspepretire",
+            "competencesspeexception"
+          ]
+        },
+        {
+          "name": "Professions",
+          "sorting": "m",
+          "color": "#91680d",
+          "packs": [
+            "professions",
+            "professionsactualplay",
+            "professionsexceptions"
+          ]
+        },
+        {
+          "name": "Objets",
+          "sorting": "m",
+          "color": "#6c4d0a",
+          "packs": [
+            "accessoires",
+            "arme",
+            "armesdist",
+            "armure",
+            "vetement",
+            "nourriture",
+            "deplacement",
+            "monnaie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aria Stars",
+      "sorting": "m",
+      "color": "#3e5f69",
+      "packs": [
+        "objetsstars",
+        "competencesstars",
+        "competencesspepretirestars",
+        "professionsstars",
+        "originesstars",
+        "languesstars"
+      ]
+    },
+    {
+      "name": "Aria Contemporain",
+      "sorting": "m",
+      "color": "#3a2113",
+      "packs": [
+        "objetscont",
+        "competencescont",
+        "professionscont",
+        "originescont",
+        "languescont"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json",
+      "flags": {}
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/fr.json",
+      "flags": {}
+    }
+  ],
+  "socket": true,
+  "grid": {
+    "distance": 1.5,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "attributes.hp",
+  "flags": {
+    "needsMigrationVersion": "4.0.0"
+  },
+  "url": "https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE",
+  "manifest": "https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/latest/download/system.json",
+  "download": "https://github.com/tomjdr4-hub/ARIA_V14_PRIVATE/releases/download/v1.0.0/ARIA_V14_PRIVATE.zip",
+  "license": "LICENSE"
+}

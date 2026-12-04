@@ -1,0 +1,19 @@
+{
+  "name": "Astrophysicien",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "LDDNnzA6Rhp19SrW",
+  "system": {
+    "description": null,
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!LDDNnzA6Rhp19SrW"
+}

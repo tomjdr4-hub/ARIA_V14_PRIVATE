@@ -1,0 +1,23 @@
+{
+  "name": "Osmanlien",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "mMebsRFrsVUW2C1u",
+  "system": {
+    "description": "<p>Langue de l'Osmanlie.</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!mMebsRFrsVUW2C1u"
+}

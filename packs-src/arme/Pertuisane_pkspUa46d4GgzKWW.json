@@ -1,0 +1,59 @@
+{
+  "_id": "pkspUa46d4GgzKWW",
+  "name": "Pertuisane",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/halberd-crescent-engraved-steel.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "1",
+    "range": 20,
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1200,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": [
+        true,
+        true
+      ],
+      "2h": false,
+      "spell": true,
+      "effects": false,
+      "tailored": false,
+      "bashing": false,
+      "13strmin": false,
+      "bow": false,
+      "crossbow": false,
+      "powder": false,
+      "throwing": false,
+      "sling": false,
+      "reloadable": false
+    },
+    "subtype": "melee",
+    "rarity": "",
+    "dmgBase": "1d6+2",
+    "dmgStat": "",
+    "dmgBonus": 0,
+    "skill": "@attacks.melee.mod",
+    "skillBonus": 0,
+    "critrange": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!pkspUa46d4GgzKWW"
+}

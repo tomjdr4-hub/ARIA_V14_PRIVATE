@@ -1,0 +1,37 @@
+{
+  "name": "Pitons",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/piton.jpg",
+  "effects": [],
+  "_id": "hTe6AKPpblFgiLDw",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 10,
+    "qtymax": null,
+    "price": 20,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "trapping"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!hTe6AKPpblFgiLDw"
+}

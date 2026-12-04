@@ -1,0 +1,23 @@
+{
+  "name": "Lingua Franca",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "1Q2mo7ptdJzvv5gP",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">La </span><span class=\"fontstyle2\">Lingua franca </span><span class=\"fontstyle0\">est la langue impos&eacute;e par l&rsquo;UGGAKU comme moyen de communication universel au sein de la Grande Route. &Ecirc;tre capable de la parler est d&rsquo;ailleurs une condition d&rsquo;admission au sein de cette civilisation.<br />Cette langue ne poss&egrave;de pas r&eacute;ellement de grammaire. Elle ne conna&icirc;t par exemple pas les temps (pass&eacute;, pr&eacute;sent, futur ne peuvent pas &ecirc;tre exprim&eacute;)</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1Q2mo7ptdJzvv5gP"
+}

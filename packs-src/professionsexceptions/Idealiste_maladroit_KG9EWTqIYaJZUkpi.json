@@ -1,0 +1,41 @@
+{
+  "_id": "KG9EWTqIYaJZUkpi",
+  "name": "Idéaliste maladroit",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "idealiste-maladroit",
+    "competences": [
+      {
+        "_id": "oMt1gEk4mPDB9VfL",
+        "name": "Insignifiance salvatrice",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">&Agrave; moins que vous ne vous interposiez activement, vous &ecirc;tes toujours la derni&egrave;re personne cibl&eacute;e, quelle que soit l&rsquo;action</span></p>",
+          "source": "",
+          "key": "insignifiance-salvatrice",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!KG9EWTqIYaJZUkpi"
+}

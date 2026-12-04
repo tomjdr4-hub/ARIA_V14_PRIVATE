@@ -1,0 +1,83 @@
+{
+  "_id": "6hZgwjxVxNxwmv06",
+  "name": "Alchimiste",
+  "type": "profession",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "key": "alchimiste",
+    "competences": [
+      {
+        "_id": "zZCMkWXYGT0kGYsu",
+        "name": "Créer une potion",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "creer-une-potion",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "1uDNg3pweIWKz7CU",
+        "name": "Identifier une substance",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "identifier-une-substance",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 40
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "4V2rBm0LCnINFI7u",
+        "name": "Magnétite Capricieuse",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Vous pouvez attirer les objets m&eacute;talliques dans un rayon de 10m autour de vous. Les armes quittent les mains de leur porteur, les serrures se d&eacute;bloquent et les seaux s'envolent.</p>\n<p>En cas d'&eacute;chec, vous obtenez l'effet inverse. Les assaillant resserent leur prise, les verrous se grippent, les seaux s'encrent au sol. Ajoutant un malus de 20% &agrave; tout jet visant &agrave; les manipuler contre leur gr&eacute;.</p>",
+          "source": "",
+          "key": "magnetite-capricieuse",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!6hZgwjxVxNxwmv06"
+}

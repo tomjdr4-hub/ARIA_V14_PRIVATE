@@ -1,0 +1,50 @@
+{
+  "_id": "dPOy7MLH4EzMwCSb",
+  "name": "Altanegra",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Ile myst&eacute;rieuse du nom d&rsquo;Altanegra, qui poss&egrave;derait une civilisation si riche que les murs de sa capitale seraient en or.</span></p>\n<p><span class=\"fontstyle0\">Aux dires de l&rsquo;explorateur d&rsquo;Aqabah, cette &icirc;le se trouvait &agrave; l&rsquo;oppos&eacute; d&rsquo;Altabianca par rapport au tropique des Spectres.&nbsp;</span></p>\n<p><span class=\"fontstyle0\"><span class=\"fontstyle0\">Altanegra abriterait des monstres &agrave; c&ocirc;t&eacute; desquels les cr&eacute;atures de l&rsquo;Osmanlie ne seraient que des proies faciles</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /></span></p>",
+    "source": "",
+    "key": "altanegra",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "EEuXjVM9SY9eWNH8",
+        "name": "Altanegrais",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 1200000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Variante de la l'Alta, proche de l'Altabiancais.</p>",
+          "source": "",
+          "key": "altanegrais",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!dPOy7MLH4EzMwCSb"
+}

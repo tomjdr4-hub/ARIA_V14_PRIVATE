@@ -1,0 +1,23 @@
+{
+  "name": "Tabasser",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "PDFhGKbtfeMvdIXu",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Se salir les mains sans utiliser d&rsquo;arme &agrave; feu est &agrave; la port&eacute;e de tout le monde. Sauf que vous y<br />avez acquis une certaine expertise en arpentant les rues. Cette comp&eacute;tence est utilis&eacute;e pour les combats &agrave; mains nues ou &agrave; armes blanches. Elle n&rsquo;est normalement pas l&eacute;tale, sauf si le joueur le pr&eacute;cise express&eacute;ment &ndash; mais dans ce cas, il devrait sans doute se demander pourquoi il a voulu faire policier.</span> </p>",
+    "source": "ARIA",
+    "key": "combat-rapproche",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!PDFhGKbtfeMvdIXu"
+}

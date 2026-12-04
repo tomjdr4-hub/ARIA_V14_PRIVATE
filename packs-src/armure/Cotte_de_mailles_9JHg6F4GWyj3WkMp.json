@@ -1,0 +1,37 @@
+{
+  "name": "Cotte de mailles",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armures/breastplate-scale-grey.webp",
+  "effects": [],
+  "_id": "9JHg6F4GWyj3WkMp",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": 6,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "chest",
+    "qty": 1,
+    "qtymax": null,
+    "price": 3500,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": true,
+      "2h": false
+    },
+    "subtype": "armor"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!9JHg6F4GWyj3WkMp"
+}

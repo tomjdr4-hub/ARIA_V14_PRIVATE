@@ -1,0 +1,22 @@
+{
+  "name": "Psychologie",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "1xkv2ItrDVZZ9Law",
+  "system": {
+    "description": "<p>Cette compétence vous permet d’avoir un aperçu des attentes des autres individus et de rester droit dans vos bottes quand on tente de vous manipuler. Elle est utilisée pour résister à Mentir, convaincre et Intimider.</p>",
+    "source": "ARIA",
+    "key": "psychologie",
+    "language": false,
+    "link1": "END",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1xkv2ItrDVZZ9Law",
+  "effects": []
+}

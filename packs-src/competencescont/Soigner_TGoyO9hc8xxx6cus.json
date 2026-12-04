@@ -1,0 +1,23 @@
+{
+  "name": "Soigner",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "TGoyO9hc8xxx6cus",
+  "system": {
+    "description": "<p>Vous permet de soigner les blessés, pour peu que vous ayez le minimum d’outils nécessaires. Un jet réussi guérit 1d6 points de vie mais un jet raté en fait perdre 1d3 de plus à la cible. Cette compétence est également utilisée pour diagnostiquer et soigner les maladies, parfois couplée avec Connaissance de la nature pour créer soi-même le remède. </p>",
+    "source": "ARIA",
+    "key": "soigner",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!TGoyO9hc8xxx6cus"
+}

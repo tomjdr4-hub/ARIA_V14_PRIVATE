@@ -1,0 +1,22 @@
+{
+  "name": "Connaissance de la nature",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "0PxTqX07tnuyy6k8",
+  "system": {
+    "description": "<p>Mélange de chimie et de biologie, cette compétence permet de reconnaître les éléments en extérieur, tels que les plantes et poisons, ou d’en savoir plus sur les animaux.</p>",
+    "source": "ARIA",
+    "key": "connaissance-nature",
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0PxTqX07tnuyy6k8",
+  "effects": []
+}

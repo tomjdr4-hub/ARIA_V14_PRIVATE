@@ -1,0 +1,41 @@
+{
+  "_id": "4ojBoyeFBESxCB5h",
+  "name": "Chasseur pacifiste",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "chasseur-pacifiste",
+    "competences": [
+      {
+        "_id": "2WlwIXK48PrhpWgR",
+        "name": "Culture orale",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous ne savez ni lire ni &eacute;crire mais disposez en &eacute;change d&rsquo;une m&eacute;moire &agrave; toute &eacute;preuve. </span></p>\n<p><span class=\"fontstyle0\">Jusqu&rsquo;&agrave; dix fois dans la campagne, vous pouvez demander &agrave; votre MJ de rafra&icirc;chir votre m&eacute;moire de joueur gr&acirc;ce &agrave; celle de votre personnage.</span></p>\n<p><span class=\"fontstyle0\"> Il doit alors combler vos oublis avec les souvenirs pr&eacute;cis et d&eacute;taill&eacute;s d&rsquo;Alpheonix.</span> </p>",
+          "source": "",
+          "key": "culture-orale",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!4ojBoyeFBESxCB5h"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Intuition",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "Fdz3dVqKk0vlFDUY",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">qu&rsquo;il s&rsquo;agisse de sixi&egrave;me sens, sens d&rsquo;araign&eacute;e ou m&ecirc;me simplement d&rsquo;exp&eacute;rience de la rue, vous avez appris &agrave; reconna&icirc;tre les indices et les trucs qui clochent. Cette comp&eacute;tence repr&eacute;sente &eacute;galement votre facult&eacute; &agrave; relier des &eacute;l&eacute;ments entre eux voire &agrave; anticiper certains faits</span></p>",
+    "source": "ARIA",
+    "key": "droit",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Fdz3dVqKk0vlFDUY"
+}

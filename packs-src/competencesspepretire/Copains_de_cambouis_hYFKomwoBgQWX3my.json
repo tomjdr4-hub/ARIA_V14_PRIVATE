@@ -1,0 +1,23 @@
+{
+  "name": "Copains de cambouis",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "hYFKomwoBgQWX3my",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Votre savoir-faire et &agrave; vos exp&eacute;riences incessantes vous ont tiss&eacute; un r&eacute;seau informel de contacts. </span></p>\n<p><span class=\"fontstyle0\">Lorsque vous rencontrez quelqu&rsquo;un qui ne rel&egrave;ve pas des classes sociales sup&eacute;rieures &ndash; &agrave; la discr&eacute;tion du MJ &ndash;, vous avez 50 % de chances d&rsquo;avoir d&eacute;j&agrave; fricot&eacute; avec lui. </span></p>\n<p><span class=\"fontstyle0\">Plus faible est votre jet de d&eacute;, meilleure est son impression &agrave; votre &eacute;gard.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!hYFKomwoBgQWX3my"
+}

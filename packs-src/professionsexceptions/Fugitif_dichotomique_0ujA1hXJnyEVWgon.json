@@ -1,0 +1,41 @@
+{
+  "_id": "0ujA1hXJnyEVWgon",
+  "name": "Fugitif dichotomique",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "fugitif-dichotomique",
+    "competences": [
+      {
+        "_id": "gQDDDR71iG0G6zn5",
+        "name": "J’ai croisé la Peur et je lui ai craché au visage",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes insensible &agrave; toute tentative d&rsquo;effroi, magique ou non.&nbsp;</span></p>\n<p><span class=\"fontstyle0\">Cette capacit&eacute; s&rsquo;applique &eacute;galement aux jets sous Intimidation qui seraient tent&eacute;s contre vous</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+          "source": "",
+          "key": "jai-croise-la-peur-et-je-lui-ai-crache-au-visage",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0ujA1hXJnyEVWgon"
+}

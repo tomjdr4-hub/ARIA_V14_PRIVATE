@@ -1,0 +1,23 @@
+{
+  "name": "Conduire un véhicule",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "tzF5Wx8DNTxDEbiU",
+  "system": {
+    "description": "<p>Cette comp&eacute;tence vous permet de diriger et/ou man&oelig;uvrer tout moyen de locomotion (voiture, camion, bateau, autre&hellip;). La pr&eacute;sence de plusieurs personnes sur les grands navires est toujours n&eacute;cessaire.</p>",
+    "source": "ARIA",
+    "key": "piloter",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!tzF5Wx8DNTxDEbiU"
+}

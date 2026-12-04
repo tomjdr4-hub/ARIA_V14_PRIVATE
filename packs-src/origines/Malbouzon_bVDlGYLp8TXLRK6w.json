@@ -1,0 +1,26 @@
+{
+  "_id": "bVDlGYLp8TXLRK6w",
+  "name": "Malbouzon",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Isol&eacute;e du reste du monde, Malbouzon se r&eacute;sume en une ville construite autour d&rsquo;un lac, au c&oelig;ur d&rsquo;une for&ecirc;t r&eacute;put&eacute;e imp&eacute;n&eacute;trable.</span> </p>",
+    "source": "",
+    "key": "malbouzon",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!bVDlGYLp8TXLRK6w"
+}

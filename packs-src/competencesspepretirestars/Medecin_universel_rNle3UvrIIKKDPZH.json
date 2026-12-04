@@ -1,0 +1,23 @@
+{
+  "name": "Médecin universel",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "rNle3UvrIIKKDPZH",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez soigner n&rsquo;importe qui, m&ecirc;me si le patient n&rsquo;est pas de votre esp&egrave;ce. En outre, les tests r&eacute;ussis de Soigner ne rendent pas 1 Point de Vie, mais 1d6 Points de Vie.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!rNle3UvrIIKKDPZH"
+}

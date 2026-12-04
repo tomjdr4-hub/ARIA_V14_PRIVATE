@@ -1,0 +1,50 @@
+{
+  "_id": "jsphggLN3k0exNno",
+  "name": "Sannakale",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Sannakale est une ville splendide, &agrave; la fois id&eacute;alement et affreusement situ&eacute;e: seule &eacute;tape entre l&rsquo;empire d&rsquo;Amasya du levant et les royaumes d&rsquo;Aria et d&rsquo;Aqabah du ponant, elle se situe malheureusement en Osmanlie.</span> </p>",
+    "source": "",
+    "key": "sannakale",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "p9SS8FmMlFQxTK8D",
+        "name": "Osmanlien",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 500000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue de l'Osmanlie.</p>",
+          "source": "",
+          "key": "osmanlien",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!jsphggLN3k0exNno"
+}

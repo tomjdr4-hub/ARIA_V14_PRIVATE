@@ -1,0 +1,48 @@
+{
+  "name": "Franc",
+  "type": "item",
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Monnaie/PieceFranc.png",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "",
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "",
+    "rarity": "common"
+  },
+  "_stats": {
+    "systemId": "aria",
+    "systemVersion": "2.2.1",
+    "coreVersion": "10.286",
+    "createdTime": 1664641134415,
+    "modifiedTime": 1664641255881,
+    "lastModifiedBy": "UEa3uVsKmbVbmFY5"
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "oJTbBoiwDbWq21Jp",
+  "_key": "!items!oJTbBoiwDbWq21Jp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Xénobiologiste",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "SXCmDMqZH5JF9IFo",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous avez un doctorat en linguistique, en philosophie et en biologie, vous avez aid&eacute; &agrave; la conception de Google Translate.</span> </p>",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!SXCmDMqZH5JF9IFo"
+}

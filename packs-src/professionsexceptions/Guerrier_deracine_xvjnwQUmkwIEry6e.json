@@ -1,0 +1,41 @@
+{
+  "_id": "xvjnwQUmkwIEry6e",
+  "name": "Guerrier déraciné",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "guerrier-deracine",
+    "competences": [
+      {
+        "_id": "jGpR4P1G11ctvHvl",
+        "name": "Frappe exotique",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous n&rsquo;avez besoin que de toucher trois fois un adversaire de taille humaine pour le faire tomber dans l&rsquo;inconscience.</span> </p>",
+          "source": "",
+          "key": "frappe-exotique",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!xvjnwQUmkwIEry6e"
+}

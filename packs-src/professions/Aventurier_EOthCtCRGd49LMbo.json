@@ -1,0 +1,41 @@
+{
+  "_id": "EOthCtCRGd49LMbo",
+  "name": "Aventurier",
+  "type": "profession",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "key": "aventurier",
+    "competences": [
+      {
+        "_id": "TRhhbPdz378qyft4",
+        "name": "Chanceuse",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Une fois par jour, vous pouvez transformer un &eacute;chec en succ&egrave;s ou un &eacute;chec critique en &eacute;chec simple. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez pas transformer un succ&egrave;s en succ&egrave;s critique.</span></p>",
+          "source": "",
+          "key": "chanceuse",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!EOthCtCRGd49LMbo"
+}

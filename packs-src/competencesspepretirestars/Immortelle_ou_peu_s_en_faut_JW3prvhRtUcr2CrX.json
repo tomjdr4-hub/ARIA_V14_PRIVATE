@@ -1,0 +1,23 @@
+{
+  "name": "Immortelle ou peu s’en faut",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "JW3prvhRtUcr2CrX",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous n&rsquo;&ecirc;tes pas tu&eacute;e lorsque vous atteignez 0 Point de Vie, seulement mise hors combat. Vous pouvez reprendre une activit&eacute; normale d&egrave;s que vous retrouvez un Point de Vie. En outre, vous ne pouvez pas recevoir de blessure : chez vous, tout repousse. En revanche, vous &ecirc;tes effectivement tu&eacute;e lorsqu&rsquo;une attaque n&rsquo;implique pas la perte de Points de Vie, mais directement la mort.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!JW3prvhRtUcr2CrX"
+}

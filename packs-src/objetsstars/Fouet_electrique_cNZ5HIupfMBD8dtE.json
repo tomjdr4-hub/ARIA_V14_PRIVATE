@@ -1,0 +1,38 @@
+{
+  "name": "Fouet électrique",
+  "type": "item",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_id": "cNZ5HIupfMBD8dtE",
+  "system": {
+    "description": "<table class=\"NormalTable\">\n<tbody>\n<tr>\n<td width=\"200\"><span class=\"fontstyle0\">Dommage sp&eacute;cial :<br /></span><span class=\"fontstyle2\">&bull; Si un adversaire n&rsquo;a pas re&ccedil;u de coup durant ce combat, pas de dommages, mais fuite ou reddition.<br />&bull; Si un adversaire a d&eacute;j&agrave; re&ccedil;u un coup et un seul durant ce com bat, 1 point de d&eacute;g&acirc;t et fuite ou reddition.<br />&bull; Si un adversaire re&ccedil;oit un troi si&egrave;me coup lors de ce combat, 1d6 points de dommage.<br />&bull; Le quatri&egrave;me coup est mortel.</span></td>\n</tr>\n</tbody>\n</table>",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "1d8",
+    "hands": 1,
+    "range": "25",
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "melee"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!cNZ5HIupfMBD8dtE"
+}

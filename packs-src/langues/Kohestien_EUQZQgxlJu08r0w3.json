@@ -1,0 +1,23 @@
+{
+  "name": "Kohestien",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "EUQZQgxlJu08r0w3",
+  "system": {
+    "description": "<p>Langue parl&eacute;e dans le Kohest, notemment par les sorci&egrave;res.</p>\n<p>Aussi appel&eacute; la langue des montagnes.</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!EUQZQgxlJu08r0w3"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Craie",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/bte-6-craies-trottoir-couleurs-3700408601058_1.webp",
+  "effects": [],
+  "_id": "d3oJ7xTJK8A3K1kf",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false
+    },
+    "subtype": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!d3oJ7xTJK8A3K1kf"
+}

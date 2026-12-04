@@ -1,0 +1,23 @@
+{
+  "name": "Seize mètres de haut",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "PLExQBKdUi2eBOuF",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous mesurez seize m&egrave;tres de haut. La majorit&eacute; des espaces ferm&eacute;s sont trop petits pour vous.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!PLExQBKdUi2eBOuF"
+}

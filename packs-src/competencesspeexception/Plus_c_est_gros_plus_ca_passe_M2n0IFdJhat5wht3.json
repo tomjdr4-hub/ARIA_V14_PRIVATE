@@ -1,0 +1,23 @@
+{
+  "name": "Plus c'est gros, plus ça passe",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "M2n0IFdJhat5wht3",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vousdisposez de +20 % &agrave; ses capacit&eacute;s physiques et de combat quand vous affrontez un monstre g&eacute;ant.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!M2n0IFdJhat5wht3"
+}

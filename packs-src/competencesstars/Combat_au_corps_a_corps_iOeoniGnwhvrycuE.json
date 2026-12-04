@@ -1,0 +1,23 @@
+{
+  "name": "Combat au corps à corps",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "iOeoniGnwhvrycuE",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Permet d&rsquo;utiliser les armes de corps &agrave; corps, des plus primitives (pied, poing, couteau, massue, pierre utilis&eacute;e pour frapper&hellip;) aux plus avanc&eacute;es (ba&iuml;onnette, tron&ccedil;onneuse ou m&ecirc;me des armes alien de contact). Un test de Comprendre l&rsquo;&eacute;trange peut &ecirc;tre requis avant d&rsquo;employer les armements les plus exotiques. La comp&eacute;tence peut aussi servir pour parer une attaque, &agrave; supposer que les armes employ&eacute;es par l&rsquo;attaquant et par le d&eacute;fenseur le permettent (un couteau alien qui tranche tout ce qu&rsquo;il touche peut difficilement &ecirc;tre par&eacute; et une tron&ccedil;onneuse n&rsquo;est d&eacute;finitivement pas une arme avec laquelle parer)</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "END",
+    "link2": "FOR",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!iOeoniGnwhvrycuE"
+}

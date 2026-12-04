@@ -1,0 +1,41 @@
+{
+  "_id": "JYSIvXfae4CBCvWT",
+  "name": "Guerrier désabusé",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "guerrier-desabuse",
+    "competences": [
+      {
+        "_id": "U9DOiORtWDluSGGe",
+        "name": "Versatilité intérieure",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Une fois par sc&eacute;nario, vous pouvez inverser le r&eacute;sultat d&rsquo;un jet de d&eacute;s, transformant les dizaines en unit&eacute;s et r&eacute;ciproquement. </span></p>\n<p><span class=\"fontstyle0\">Il est impossible d&rsquo;obtenir un succ&egrave;s critique de la sorte.</span> </p>",
+          "source": "",
+          "key": "versatilite-interieure",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!JYSIvXfae4CBCvWT"
+}

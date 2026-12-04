@@ -1,0 +1,62 @@
+{
+  "_id": "4lrEjWrDkGcJed41",
+  "name": "Magicien de la mort",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "magicien-de-la-mort",
+    "competences": [
+      {
+        "_id": "0DzsX9GSBfNxn3Lc",
+        "name": "Magie de la mort",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": null,
+          "source": "",
+          "key": "magie-de-la-mort",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "A3KOHIUdsN3SExdJ",
+        "name": "Résistance au froid",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous ne subissez aucune blessure li&eacute;e au froid, m&ecirc;me en cas de temp&ecirc;te de glace</span> </p>",
+          "source": "",
+          "key": "resistance-au-froid",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!4lrEjWrDkGcJed41"
+}

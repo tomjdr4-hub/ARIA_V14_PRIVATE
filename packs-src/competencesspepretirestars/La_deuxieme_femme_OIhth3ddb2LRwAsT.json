@@ -1,0 +1,23 @@
+{
+  "name": "La deuxième femme",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "OIhth3ddb2LRwAsT",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Liu Yang est consid&eacute;r&eacute;e comme votre &laquo; porte-bonheur &raquo; lors des tests de Garder son calme. Cependant, si elle est morte ou absente, vous avez un malus de 10 lors des tests de Garder son calme</span>&nbsp;</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!OIhth3ddb2LRwAsT"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Lien tellurique",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "sMeqtYtXH0UYp7f1",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes li&eacute;e &agrave; votre cristal, exploitable pour n&rsquo;importe quel automate et qui ne peut &ecirc;tre &eacute;teint ou d&eacute;truit sans votre consentement. </span></p>\n<p><span class=\"fontstyle0\">Tout automate fabriqu&eacute; s&rsquo;av&egrave;re donc totalement fonctionnel, sans possibilit&eacute; de panne</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!sMeqtYtXH0UYp7f1"
+}

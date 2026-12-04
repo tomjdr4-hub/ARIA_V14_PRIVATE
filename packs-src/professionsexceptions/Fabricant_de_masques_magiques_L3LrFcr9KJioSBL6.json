@@ -1,0 +1,41 @@
+{
+  "_id": "L3LrFcr9KJioSBL6",
+  "name": "Fabricant de masques magiques",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "fabricant-de-masques-magiques",
+    "competences": [
+      {
+        "_id": "qCMt3lBBROxUwCA2",
+        "name": "Fabricant de masques",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Le joueur d&eacute;crit le pouvoir du masque que son personnage veut cr&eacute;er et le ou la MJ estime la difficult&eacute; d&rsquo;une telle conception, sur une &eacute;chelle de 1 &agrave; 10. </span></p>\n<p><span class=\"fontstyle0\">Par exemple, un masque qui rend silencieux vaudrait 1 alors qu&rsquo;un masque foudroyant celui que l&rsquo;on regarde vaudrait 10.</span></p>\n<p><span class=\"fontstyle0\">Le PJ lance ensuite 2d6 et doit obtenir un r&eacute;sultat strictement sup&eacute;rieur &agrave; la difficult&eacute;.</span></p>\n<p><span class=\"fontstyle0\">Sur un 12, le masque est impossible &agrave; cr&eacute;er, hors de la puissance du personnage. </span></p>\n<p><span class=\"fontstyle0\">Si le jet est r&eacute;ussi, Altahimir doit r&eacute;unir les composants, pour une valeur totale &eacute;gale &agrave; Difficult&eacute; x 10 couronnes d&rsquo;or. </span></p>\n<p><span class=\"fontstyle0\">Il lui faut ensuite Difficult&eacute; semaines pour cr&eacute;er le masque, qui ne pourra alors servir que (11 &ndash; Difficult&eacute;) fois.)</span></p>\n<p><span class=\"fontstyle0\">Exemple : Un masque de difficult&eacute; 10 n&eacute;cessite 10 semaines de fabrication et 100 couronnes d&rsquo;or de mat&eacute;riaux.</span></p>\n<p><span class=\"fontstyle0\">Il ne peut servir qu&rsquo;une seule fois.</span></p>\n<p><span class=\"fontstyle0\">&Agrave; l&rsquo;inverse, un masque de difficult&eacute; 1 n&rsquo;implique qu&rsquo;une semaine de fabrication et 10 couronnes d&rsquo;or de mat&eacute;riaux. </span></p>\n<p><span class=\"fontstyle0\">Il peut en outre &ecirc;tre utilis&eacute; 10 fois</span></p>",
+          "source": "",
+          "key": "fabricant-de-masques",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!L3LrFcr9KJioSBL6"
+}

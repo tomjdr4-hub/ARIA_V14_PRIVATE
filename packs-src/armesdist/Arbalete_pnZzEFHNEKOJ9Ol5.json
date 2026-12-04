@@ -1,0 +1,38 @@
+{
+  "name": "Arbalète",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/ArmesDistances/crossbow-purple.webp",
+  "effects": [],
+  "_id": "pnZzEFHNEKOJ9Ol5",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": "50m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 2500,
+    "dmgBase": "2d6",
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "2h": true
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!pnZzEFHNEKOJ9Ol5"
+}

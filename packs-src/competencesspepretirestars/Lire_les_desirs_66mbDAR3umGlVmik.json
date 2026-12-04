@@ -1,0 +1,23 @@
+{
+  "name": "Lire les désirs",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "66mbDAR3umGlVmik",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez effectuer un test d&rsquo;Intuition pour apprendre ce qu&rsquo;un &ecirc;tre pensant d&eacute;sir le plus.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!66mbDAR3umGlVmik"
+}

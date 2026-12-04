@@ -1,0 +1,62 @@
+{
+  "_id": "OtL9LCI1uUQIevQn",
+  "name": "poignard",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/dagger-straight-blue.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "1",
+    "range": "5",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 300,
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": [
+        true,
+        true
+      ],
+      "2h": false,
+      "spell": [
+        true,
+        true
+      ],
+      "effects": false,
+      "tailored": false,
+      "bashing": false,
+      "13strmin": false,
+      "bow": false,
+      "crossbow": false,
+      "powder": false,
+      "throwing": false,
+      "sling": false,
+      "reloadable": false
+    },
+    "subtype": "ranged",
+    "rarity": "",
+    "dmgBase": "1d3+2",
+    "dmgStat": "",
+    "dmgBonus": 0,
+    "skill": "@attacks.melee.mod",
+    "skillBonus": 0,
+    "critrange": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!OtL9LCI1uUQIevQn"
+}

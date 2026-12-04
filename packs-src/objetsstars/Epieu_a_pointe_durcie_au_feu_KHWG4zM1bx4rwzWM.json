@@ -1,0 +1,38 @@
+{
+  "name": "Epieu à pointe durcie au feu",
+  "type": "item",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_id": "KHWG4zM1bx4rwzWM",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "1d4",
+    "hands": 1,
+    "range": "25",
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!KHWG4zM1bx4rwzWM"
+}

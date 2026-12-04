@@ -1,0 +1,19 @@
+{
+  "name": "Ingénieur",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "IJFtdPodLIqmN6J1",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Concepteur de la station Mars First de SpaceY, vous n&rsquo;&ecirc;tes pas simplement un g&eacute;nial architecte de calculs et de papiers&thinsp;: dans les situations d&rsquo;urgence, vous savez garder votre calme et r&eacute;parer n&rsquo;importe quoi avec ce que vous avez sous la main</span>&nbsp;</p>",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!IJFtdPodLIqmN6J1"
+}

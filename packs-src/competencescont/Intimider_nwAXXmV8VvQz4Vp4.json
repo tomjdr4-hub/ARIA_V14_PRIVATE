@@ -1,0 +1,23 @@
+{
+  "name": "Intimider",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "nwAXXmV8VvQz4Vp4",
+  "system": {
+    "description": "<p>Parfois, la parole ne suffit pas et il vous faudra manier la menace, les sous-entendus et la grosse voix pour forcer votre auditoire à être d’accord avec vous. Intimider entre en jeu à ce moment-là. </p>",
+    "source": "ARIA",
+    "key": "intimider",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!nwAXXmV8VvQz4Vp4"
+}

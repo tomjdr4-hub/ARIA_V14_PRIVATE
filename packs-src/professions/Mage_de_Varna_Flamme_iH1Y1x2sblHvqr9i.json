@@ -1,0 +1,62 @@
+{
+  "_id": "iH1Y1x2sblHvqr9i",
+  "name": "Mage de Varna (Flamme)",
+  "type": "profession",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "key": "mage-de-varna-flamme",
+    "competences": [
+      {
+        "_id": "9vIHjZ1ebJ7JBJ0I",
+        "name": "Flamme",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": null,
+          "source": "",
+          "key": "flamme",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "7py6HdTxdPf67qkR",
+        "name": "Création d'eau",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Une fois par jour, vous pouvez g&eacute;n&eacute;rer suffisamment d&rsquo;eau pour hydrater un humain pendant une journ&eacute;e (environ 2 litres).</span></p>\n<p><span class=\"fontstyle0\">Vous devez simplement prendre soin de bien vous s&eacute;cher les mains apr&egrave;s un tel miracle, pour &eacute;viter de parasiter la g&eacute;n&eacute;ration de flamme.</span> </p>",
+          "source": "",
+          "key": "creation-deau",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!iH1Y1x2sblHvqr9i"
+}

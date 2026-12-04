@@ -1,0 +1,23 @@
+{
+  "name": "Sens de la traque",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "UX2GBLT3qM8P5pN5",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous connaissez instinctivement l&rsquo;orientation vers laquelle se tourner pour trouver un mage atteint de la folie de la fin. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez vous focaliser sur un mage en particulier et votre sens de la traque peut tout &agrave; fait passer d&rsquo;un mage &agrave; un autre en fonction de la proximit&eacute;. </span></p>\n<p><span class=\"fontstyle0\">Quand vous faites appel &agrave; cette capacit&eacute;, faites votre jet sous Sens de la traque de sorte que SEUL LE OU LA MJ connaisse le r&eacute;sultat. </span></p>\n<p><span class=\"fontstyle0\">Il vous indiquera alors la direction, sans que vous sachiez si elle est digne de foi ou non.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!UX2GBLT3qM8P5pN5"
+}

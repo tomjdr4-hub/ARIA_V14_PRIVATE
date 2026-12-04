@@ -1,0 +1,23 @@
+{
+  "name": "Courir, sauter, nager",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "GXGGyJW1FzFKQnaS",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Cette comp&eacute;tence est employ&eacute;e pour toute activit&eacute; physique qui requiert un minimum de technique. La majorit&eacute; des sports rel&egrave;vent de cette comp&eacute;tence, par exemple. En revanche, soulever quelque chose de lourd ou rattraper un objet qui tombe ne rel&egrave;vent pas de cette comp&eacute;tence. Dans le premier cas, c&rsquo;est une pure question de Force, dans le deuxi&egrave;me de Dext&eacute;rit&eacute;</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "END",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!GXGGyJW1FzFKQnaS"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Source d’ennuis",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "Dm9AdNSXZV7pSO8F",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Le MJ ignore compl&eacute;tement les m&eacute;thodes pour d&eacute;signer un PJ qui est sur le point d&rsquo;avoir un probl&egrave;me. Cela tombe sur vous.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Dm9AdNSXZV7pSO8F"
+}

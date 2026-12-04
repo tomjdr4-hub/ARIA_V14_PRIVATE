@@ -1,0 +1,37 @@
+{
+  "name": "Cataplasme",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Accessoires/cloth-bolt-grey.webp",
+  "effects": [],
+  "_id": "wr10VTq5vYAb1cfq",
+  "system": {
+    "description": "<p>Soigne 1d4 points de vie</p>",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 3,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "trapping"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!wr10VTq5vYAb1cfq"
+}

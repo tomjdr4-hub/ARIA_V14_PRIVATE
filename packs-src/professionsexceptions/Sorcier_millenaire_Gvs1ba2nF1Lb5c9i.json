@@ -1,0 +1,62 @@
+{
+  "_id": "Gvs1ba2nF1Lb5c9i",
+  "name": "Sorcier millénaire",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "sorcier-millenaire",
+    "competences": [
+      {
+        "_id": "2xoxTyvKer98Cayf",
+        "name": "Immortalité",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous n&rsquo;avez pas de points de vie. </span></p>\n<p><span class=\"fontstyle0\">En cas d&rsquo;attaque, il sombre dans un coma rapide puis revit. </span></p>\n<p><span class=\"fontstyle0\">Si vous perdez un membre, vous vivez quand m&ecirc;me.</span></p>",
+          "source": "",
+          "key": "immortalite",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "xeukL4VS3HoetkxN",
+        "name": "Parler avec la nature",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Cette magie permet &agrave; Harpokhrat d&rsquo;&eacute;couter des informations sur ce qu&rsquo;il s&rsquo;est pass&eacute; dans la zone o&ugrave; il se trouve. </span></p>\n<p><span class=\"fontstyle0\">En cas de succ&egrave;s critique, il peut m&ecirc;me &laquo; demander &raquo; &agrave; la nature de se modifier &ndash; un cours d&rsquo;eau s&rsquo;apaise, une montagne laisse ouvrir une grotte&hellip;</span> </p>",
+          "source": "",
+          "key": "parler-avec-la-nature",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 80
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Gvs1ba2nF1Lb5c9i"
+}

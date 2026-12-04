@@ -1,0 +1,23 @@
+{
+  "name": "Maîtres inconnus",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "TfoJ4tDdwk8IBrSY",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ob&eacute;issez &agrave; des ma&icirc;tres aliens myst&eacute;rieux, qui pour le moment vous ordonnent de suivre les PJ et de leur retransmettre tout ce qu&rsquo;ils accomplissent.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!TfoJ4tDdwk8IBrSY"
+}

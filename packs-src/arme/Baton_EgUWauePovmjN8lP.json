@@ -1,0 +1,52 @@
+{
+  "_id": "EgUWauePovmjN8lP",
+  "name": "Bâton",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/staff-simple-gold.webp",
+  "effects": [],
+  "system": {
+    "description": "<div title=\"Page 65\">\n<div>\n<div>\n<div>\n<p>Le bâton correspond à une arme improvisée, comme une branche ramassée en forêt.</p>\n</div>\n</div>\n</div>\n</div>",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "2",
+    "range": 0,
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 10,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": false,
+      "2h": true,
+      "spell": false,
+      "effects": false,
+      "tailored": false,
+      "bashing": false,
+      "13strmin": false,
+      "dr": false
+    },
+    "subtype": "melee",
+    "rarity": "common",
+    "dmgBase": "1d6",
+    "dmgStat": "",
+    "dmgBonus": 0,
+    "skill": "@attacks.melee.mod",
+    "skillBonus": 0,
+    "critrange": "",
+    "defBonus": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!EgUWauePovmjN8lP"
+}

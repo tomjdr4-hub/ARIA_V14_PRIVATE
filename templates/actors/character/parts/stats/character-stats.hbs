@@ -1,0 +1,43 @@
+<div class="flexrow no-wrap stats">
+    <div class="sidebar flex1 pos_relative">
+        <div class="attrvertalign">
+            <img class="profession-img" src="{{actor.img}}" data-edit="img" data-action="editImage" title="{{actor.name}}"/>
+        </div>
+    </div>
+    <div class="flexrow flex3">
+        {{#if (or (isAriaTypeSetting "aria") (isAriaTypeSetting "stars"))}}
+        <div class="flex1 layout center carac pos_relative">
+            <!-- STATS -->
+            {{> "systems/ARIA_V14_PRIVATE/templates/actors/character/parts/stats/character-attributes.hbs"}}
+        </div>
+        {{/if}}
+
+        {{#if (isEnabled "allowInitiative")}}
+         <div class="flex1 layout center hpcol1 pos_relative">
+            <!-- HP -->
+            {{> "systems/ARIA_V14_PRIVATE/templates/actors/character/parts/stats/character-hp-init.hbs"}}
+        </div>
+        <div class="flex1 layout center hpcol pos_relative">
+            <!-- HP -->
+            {{> "systems/ARIA_V14_PRIVATE/templates/actors/character/parts/stats/character-initiative.hbs"}}
+        </div>
+        {{else}}
+        <div class="flex1 layout center hpcol pos_relative">
+            <!-- HP -->
+            {{> "systems/ARIA_V14_PRIVATE/templates/actors/character/parts/stats/character-hp.hbs"}}
+        </div>
+        {{/if}}
+        <div class="flex1 layout center degatcol pos_relative">
+            <!-- ATTAQUES -->
+            {{> "systems/ARIA_V14_PRIVATE/templates/actors/character/parts/stats/character-attacks.hbs"}}
+        </div>
+        
+    </div>
+</div>
+
+<div class="flexrow no-wrap description_row">
+    <div class="flexcol"> 
+        <div class="form-header">{{ localize "ARIA.details.description" }}</div>
+        <prose-mirror class="editor" name="system.description" toggled value="{{system.description}}" data-document-uuid="{{document.uuid}}" {{#unless editable}}disabled{{/unless}}>{{{biographyHTML}}}</prose-mirror>
+    </div>
+</div>

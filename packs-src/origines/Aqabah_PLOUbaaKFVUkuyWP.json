@@ -1,0 +1,55 @@
+{
+  "_id": "PLOUbaaKFVUkuyWP",
+  "name": "Aqabah",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Sultanat au ponant de la mer de la Morsure, s&eacute;par&eacute; d&rsquo;Aria par un simple d&eacute;troit. </span></p>\n<p><span class=\"fontstyle0\">Actuellement en guerre avec Aria pour une histoire de sceptre.</span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "aqabah",
+    "bonuses": {
+      "str": -2,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 2
+    },
+    "competences": [
+      {
+        "_id": "PcxIlJ0SDI2neH3U",
+        "name": "Aqab",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 300000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue officielle du Sultanat d'Aqabah.</p>",
+          "source": "",
+          "key": "aqab",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!PLOUbaaKFVUkuyWP"
+}

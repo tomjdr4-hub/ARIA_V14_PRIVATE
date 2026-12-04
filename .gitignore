@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.vs/
+.vscode/
+*.lock
+# Fichiers d'exécution LevelDB (régénérés par Foundry)
+packs/**/LOCK
+packs/**/LOG
+packs/**/LOG.old

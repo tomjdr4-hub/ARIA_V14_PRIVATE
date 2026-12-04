@@ -1,0 +1,22 @@
+{
+  "name": "Esquiver",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "1NoVCs79epbEHqbK",
+  "system": {
+    "description": "<p>Cette compétence permet d’éviter les différents coups qui vous sont portés, avec un malus de -20 % lorsqu’il s’agit d’attaques à distance. Vous ne pouvez pas attaquer le même tour où vous esquivez.</p>",
+    "source": "ARIA",
+    "key": "esquive",
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1NoVCs79epbEHqbK",
+  "effects": []
+}

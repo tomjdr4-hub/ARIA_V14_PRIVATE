@@ -1,0 +1,23 @@
+{
+  "name": "« Hé, mais je te reconnais, toi ! »",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "oNJHOOdhQubxz1aM",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous avez des ennemis presque partout. Chaque fois que vous discutez avec un nouvel&nbsp; interlocuteur, jetez 1d10.<br />Si vous obtenez un 1, la personne avec qui vous parlez a &eacute;t&eacute; l&eacute;s&eacute;e par vos actions (m&ecirc;me si vous n&rsquo;en avez gard&eacute; aucun souvenir). Sa r&eacute;action est &agrave; la discr&eacute;tion du MJ.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!oNJHOOdhQubxz1aM"
+}

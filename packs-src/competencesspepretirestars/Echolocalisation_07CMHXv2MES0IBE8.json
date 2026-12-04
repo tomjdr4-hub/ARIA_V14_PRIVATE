@@ -1,0 +1,23 @@
+{
+  "name": "Écholocalisation",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "07CMHXv2MES0IBE8",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous disposez d&rsquo;un sens suppl&eacute;mentaire, une forme d&rsquo;&eacute;cholocalisation complexe qui vous permet de voir dans le noir, m&ecirc;me absolu, et sous l&rsquo;eau, m&ecirc;me en l&rsquo;absence totale de lumi&egrave;re. Ce sens a une port&eacute;e d&rsquo;une centaine de m&egrave;tres.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!07CMHXv2MES0IBE8"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Je suis un échec",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "YZhn2GSGwjshCGrf",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous avez intimement int&eacute;gr&eacute; le fait que vous n&rsquo;&ecirc;tes qu&rsquo;un &eacute;chec incapable de nuire &agrave; quiconque. Sauf si vous &ecirc;tes accul&eacute;, vous attaquez avec un malus de -20 (pas de malus sur la d&eacute;fense).</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!YZhn2GSGwjshCGrf"
+}

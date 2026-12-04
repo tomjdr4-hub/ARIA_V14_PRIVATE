@@ -1,0 +1,23 @@
+{
+  "name": "Garder son calme",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "I9SPPR7tpTfvfWDd",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">L&rsquo;art de r&eacute;sister &agrave; toutes les situations mentalement &eacute;prouvantes. Cela recouvre la capacit&eacute; &agrave; r&eacute;sister &agrave; la torture, mais aussi celle de supporter des spectacles affreux sans en faire des cauchemars ou encore de tol&eacute;rer le contact mental avec un esprit fondamentalement &eacute;tranger, dans le cas d&rsquo;un contact t&eacute;l&eacute;pathique, par exemple. C&rsquo;est la comp&eacute;tence qui mesure &agrave; quel point le personnage est mentalement stable et &eacute;quilibr&eacute;&hellip; ou susceptible de sombrer facilement dans la folie.<br />Si le PJ peut, lors de ce test, toucher un objet f&eacute;tiche qu&rsquo;il a en sa possession, il obtient un bonus de +10%. S&rsquo;il peut m&ecirc;me l&rsquo;utiliser lors de ce test, le bonus est de +25 %.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "END",
+    "link2": "INTU",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!I9SPPR7tpTfvfWDd"
+}

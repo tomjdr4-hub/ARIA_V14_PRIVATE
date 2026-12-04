@@ -1,0 +1,23 @@
+{
+  "name": "Médecine légale",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "q4pvCsotZneMKoiC",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">vous ma&icirc;trisez le jargon m&eacute;dical des sc&egrave;nes de crime, le vocabulaire hyper pointu des autopsies et les noms &agrave; rallonge des substances illicites pr&eacute;lev&eacute;es lors des examens. Vous avez &eacute;galement appris &agrave; pratiquer et &agrave; op&eacute;rer, que ce soit sur des &ecirc;tres vivants ou des cadavres.</span> </p>",
+    "source": "ARIA",
+    "key": "survie",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!q4pvCsotZneMKoiC"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Chevalier de coeur",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "GK5IG5QodYbecraW",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez vous interposer pour subir les d&eacute;sagr&eacute;ments d&rsquo;un autre personnage &agrave; sa place. </span></p>\n<p><span class=\"fontstyle0\">La personne en question doit simplement &ecirc;tre &agrave; moins de cinq m&egrave;tres de vous</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 60
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!GK5IG5QodYbecraW"
+}

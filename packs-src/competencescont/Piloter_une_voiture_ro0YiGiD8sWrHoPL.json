@@ -1,0 +1,23 @@
+{
+  "name": "Piloter une voiture",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "ro0YiGiD8sWrHoPL",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">cette comp&eacute;tence repr&eacute;sente votre ma&icirc;trise de la conduite au volant d&rsquo;une voiture, que ce soit en course poursuite dans des rues bond&eacute;es ou au milieu du d&eacute;sert dans des dunes ensabl&eacute;es</span> </p>",
+    "source": "ARIA",
+    "key": "piloter",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ro0YiGiD8sWrHoPL"
+}

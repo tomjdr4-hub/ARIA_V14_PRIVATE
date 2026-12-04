@@ -1,0 +1,83 @@
+{
+  "_id": "LuUEHGL3GCtPCoWt",
+  "name": "Miséricordieux",
+  "type": "profession",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "key": "misericordieux",
+    "competences": [
+      {
+        "_id": "76OuSCO42DKvts2N",
+        "name": "Modélisation",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "modelisation",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "xjBHEXVaUZUmP9hZ",
+        "name": "Voler la magie",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "voler-la-magie",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 30
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "UX2GBLT3qM8P5pN5",
+        "name": "Sens de la traque",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous connaissez instinctivement l&rsquo;orientation vers laquelle se tourner pour trouver un mage atteint de la folie de la fin. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez vous focaliser sur un mage en particulier et votre sens de la traque peut tout &agrave; fait passer d&rsquo;un mage &agrave; un autre en fonction de la proximit&eacute;. </span></p>\n<p><span class=\"fontstyle0\">Quand vous faites appel &agrave; cette capacit&eacute;, faites votre jet sous Sens de la traque de sorte que SEUL LE OU LA MJ connaisse le r&eacute;sultat. </span></p>\n<p><span class=\"fontstyle0\">Il vous indiquera alors la direction, sans que vous sachiez si elle est digne de foi ou non.</span></p>",
+          "source": "",
+          "key": "sens-de-la-traque",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!LuUEHGL3GCtPCoWt"
+}

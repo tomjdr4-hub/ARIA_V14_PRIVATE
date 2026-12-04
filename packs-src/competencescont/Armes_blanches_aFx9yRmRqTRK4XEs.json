@@ -1,0 +1,23 @@
+{
+  "name": "Armes blanches",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "aFx9yRmRqTRK4XEs",
+  "system": {
+    "description": "<p>Permet d’utiliser les armes de corps à corps en combat, qu’elles soient à une ou deux mains. Est également utilisé pour parer si le personnage dispose d’une arme adéquate. Une seule et même compétence de Combat rapproché est utilisée pour toutes les armes de corps à corps mais le MJ peut imposer un malus de -10 % s’il estime l’arme employée trop exotique pour le personnage. </p>",
+    "source": "ARIA",
+    "key": "combat-rapproche",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!aFx9yRmRqTRK4XEs"
+}

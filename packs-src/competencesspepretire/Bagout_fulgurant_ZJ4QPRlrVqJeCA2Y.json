@@ -1,0 +1,23 @@
+{
+  "name": "Bagout fulgurant",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "ZJ4QPRlrVqJeCA2Y",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes litt&eacute;ralement capable de faire prendre des vessies pour des lanternes &agrave; votre interlocuteur ou votre interlocutrice.</span></p>\n<p><span class=\"fontstyle0\">Ce dernier ou cette derni&egrave;re croit sans discuter vos affirmations et se range &agrave; votre avis directement. Il ou elle n&rsquo;en devient pas forc&eacute;ment un&bull;e alli&eacute;&bull;e pour autant. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez utiliser ce pouvoir que dix fois durant la campagne.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ZJ4QPRlrVqJeCA2Y"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Chalumeau araignée",
+  "type": "item",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_id": "8wvcTQiQr5pPOwLD",
+  "system": {
+    "description": "<table class=\"NormalTable\">\n<tbody>\n<tr>\n<td width=\"200\"><span class=\"fontstyle0\">Aucune armure </span><span class=\"fontstyle2\">ne s&rsquo;applique.<br /></span><span class=\"fontstyle0\">Munitions : </span><span class=\"fontstyle2\">40 points d&rsquo;&eacute;nergie.<br />D&eacute;pense 1d10 points d&rsquo;&eacute;nergie<br />&agrave; chaque combat, quel que soit<br />le nombre de coups port&eacute;s</span></td>\n</tr>\n</tbody>\n</table>",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "2d10",
+    "hands": 1,
+    "range": "25",
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 0,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "melee"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!8wvcTQiQr5pPOwLD"
+}

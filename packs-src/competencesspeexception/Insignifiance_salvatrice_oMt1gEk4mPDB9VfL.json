@@ -1,0 +1,23 @@
+{
+  "name": "Insignifiance salvatrice",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "oMt1gEk4mPDB9VfL",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">&Agrave; moins que vous ne vous interposiez activement, vous &ecirc;tes toujours la derni&egrave;re personne cibl&eacute;e, quelle que soit l&rsquo;action</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!oMt1gEk4mPDB9VfL"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Lire / Ecrire",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "1pzjmO6f68wOCmdA",
+  "system": {
+    "description": "<p>Sans cette compétence, un héros ne peut absolument rien lire, pas même un panneau indicateur. Lire un livre nécessite une demi-journée par partie distincte. </p>",
+    "source": "ARIA",
+    "key": "lire",
+    "language": false,
+    "link1": "INT",
+    "link2": "CHA",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1pzjmO6f68wOCmdA",
+  "effects": []
+}

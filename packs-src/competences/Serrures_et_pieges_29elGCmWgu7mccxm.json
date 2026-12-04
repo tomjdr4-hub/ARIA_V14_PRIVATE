@@ -1,0 +1,22 @@
+{
+  "name": "Serrures et pièges",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "29elGCmWgu7mccxm",
+  "system": {
+    "description": "<p>Vous permet de crocheter ou verrouiller tout type de serrure non magique et de fabriquer ou désamorcer tout type de piège mécanique. </p>",
+    "source": "ARIA",
+    "key": "serrures",
+    "language": false,
+    "link1": "DEX",
+    "link2": "END",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!29elGCmWgu7mccxm",
+  "effects": []
+}

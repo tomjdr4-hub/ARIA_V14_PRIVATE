@@ -1,0 +1,38 @@
+{
+  "name": "Bola",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/ArmesDistances/bolas-stone.webp",
+  "effects": [],
+  "_id": "pjA90g99mow6N0Sl",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": "Force x 3m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 500,
+    "dmgBase": "1d3",
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!pjA90g99mow6N0Sl"
+}

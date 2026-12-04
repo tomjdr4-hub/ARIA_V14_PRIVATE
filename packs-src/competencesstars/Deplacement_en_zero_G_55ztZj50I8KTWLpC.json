@@ -1,0 +1,23 @@
+{
+  "name": "Déplacement en zéro G",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "55ztZj50I8KTWLpC",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Recouvre l&rsquo;art de se d&eacute;placer en apesanteur. Le personnage sait g&eacute;rer les pouss&eacute;es et les directions afin de se rendre l&agrave; o&ugrave; il veut, sans manquer sa cible, s&rsquo;&eacute;craser dessus ou la rejoindre &agrave; une allure d&rsquo;escargot.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "FOR",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!55ztZj50I8KTWLpC"
+}

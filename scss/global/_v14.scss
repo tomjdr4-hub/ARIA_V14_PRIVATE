@@ -1,0 +1,37 @@
+@use "../utils/colors";
+
+/* ----------------------------------------- */
+/*  Ajustements Foundry v14 (ApplicationV2)  */
+/* ----------------------------------------- */
+
+/* Le thème v14 colore le texte des liens en clair : on garde les couleurs d'Aria sur les fiches */
+.aria.sheet nav.sheet-tabs.tabs .item {
+  color: colors.$c-darkbrown;
+}
+
+/* Éditeur ProseMirror des descriptions */
+.aria.sheet prose-mirror.editor {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: colors.$c-black;
+}
+
+/* Main de cartes magiques */
+.aria.cardsHand .window-content {
+  padding: 0 0.5rem;
+}
+.aria.cardsHand .areaTitles,
+.aria.cardsHand .areaTitles a {
+  color: colors.$c-darkbrown;
+  margin: 0.5rem 0 0;
+}
+
+/* Boîte d'options de jet */
+#configRollDialog .divTitle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0 2px;
+}

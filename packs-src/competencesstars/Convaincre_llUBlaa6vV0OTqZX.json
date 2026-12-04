@@ -1,0 +1,23 @@
+{
+  "name": "Convaincre",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "llUBlaa6vV0OTqZX",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Recouvre &agrave; la fois l&rsquo;art de l&rsquo;argumentation et la capacit&eacute; &agrave; se faire ob&eacute;ir, de gr&eacute; ou de force. La d&eacute;monstration, l&rsquo;intimidation, le charme, la menace&hellip; Tout cela rel&egrave;ve de Convaincre</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "FOR",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!llUBlaa6vV0OTqZX"
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Javelot",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/javelin.webp",
+  "effects": [],
+  "_id": "TMCr99DlkRvjzSMA",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": null,
+    "hands": "1",
+    "range": "Force x 3m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": 10,
+    "price": 300,
+    "dmgBase": "1d6+1",
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "two-handed": [
+        true,
+        true
+      ],
+      "2h": true,
+      "spell": true,
+      "effects": false,
+      "tailored": false,
+      "bashing": false,
+      "13strmin": false,
+      "bow": false,
+      "crossbow": false,
+      "powder": false,
+      "throwing": false,
+      "sling": false,
+      "reloadable": false
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!TMCr99DlkRvjzSMA"
+}

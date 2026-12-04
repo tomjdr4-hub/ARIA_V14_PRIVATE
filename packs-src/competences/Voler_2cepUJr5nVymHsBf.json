@@ -1,0 +1,22 @@
+{
+  "name": "Voler",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "2cepUJr5nVymHsBf",
+  "system": {
+    "description": "<p>Compétence préférée des roublards et autre tire-laine, Voler permet au personnage de soulager un propriétaire de ses menues possessions, qu’il s’agisse d’une bourse pleine de pièces, d’une bague ou autres objets. Le MJ peut imposer un malus si l’objet à dérober est particulièrement imposant. La victime du larcin a droit à un jet sous Perception pour prendre le voleur sur le fait.</p>",
+    "source": "ARIA",
+    "key": "voler",
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!2cepUJr5nVymHsBf",
+  "effects": []
+}

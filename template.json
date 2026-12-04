@@ -1,0 +1,220 @@
+{
+  "Actor": {
+    "types": [
+      "character",
+      "npc",
+      "loot"
+    ],
+    "templates": {
+      "stats": {
+        "stats": {
+          "str" : {
+            "key" : "str",
+            "label" : "ARIA.stats.str.label",
+            "abbrev" : "ARIA.stats.str.abbrev",
+            "base": 10,
+            "value": 10
+          },
+          "dex" : {
+            "key" : "dex",
+            "label" : "ARIA.stats.dex.label",
+            "abbrev" : "ARIA.stats.dex.abbrev",
+            "base": 10,
+            "value": 10
+          },
+          "end" : {
+            "key" : "end",
+            "label" : "ARIA.stats.end.label",
+            "abbrev" : "ARIA.stats.end.abbrev",
+            "base": 10,
+            "value": 10
+          },
+          "int" : {
+            "key" : "int",
+            "label" : "ARIA.stats.int.label",
+            "abbrev" : "ARIA.stats.int.abbrev",
+            "base": 10,
+            "value": 10
+          },
+          "cha" : {
+            "key" : "cha",
+            "label" : "ARIA.stats.cha.label",
+            "abbrev" : "ARIA.stats.cha.abbrev",
+            "base": 10,
+            "value": 10
+          },
+          "intu" : {
+            "key" : "intu",
+            "label" : "ARIA.stats.intu.label",
+            "abbrev" : "ARIA.stats.intu.abbrev",
+            "base": 10,
+            "value": 10
+          }
+        }
+      },
+      "common": {
+        "description": "",
+        "genial": "",
+        "mais": "",
+        "attributes": {
+          "hp": {
+            "key" : "hp",
+            "label" : "ARIA.attributes.hp.label",
+            "abbrev" : "ARIA.attributes.hp.abbrev",
+            "base": 10,
+            "bonus": 0,
+            "value": 10,
+            "max": 10
+          },
+          "def": {
+            "key" : "def",
+            "label" : "ARIA.attributes.def.label",
+            "abbrev" : "ARIA.attributes.def.abbrev",
+            "base": 0,
+            "bonus": 0,
+            "value": 0
+          },
+          "hit": {
+            "key" : "hit",
+            "label" : "ARIA.attributes.hit.label",
+            "abbrev" : "ARIA.attributes.hit.abbrev",
+            "base": 0,
+            "bonus": 0,
+            "value": 0
+          },
+          "mental": {
+            "key" : "mental",
+            "label" : "ARIA.attributes.mental.label",
+            "abbrev" : "ARIA.attributes.mental.abbrev",
+            "base": 0,
+            "bonus": 0,
+            "value": 0
+          },
+          "initiative": 0
+        },
+        "currency": {
+          "gp": {
+            "key" : "gp",
+            "label" : "ARIA.currency.gp.label",
+            "abbrev" : "ARIA.currency.gp.abbrev",
+            "qty" : 0
+          },
+          "sp": {
+            "key" : "sp",
+            "label" : "ARIA.currency.sp.label",
+            "abbrev" : "ARIA.currency.sp.abbrev",
+            "qty" : 0
+          },
+          "cp": {
+            "key" : "cp",
+            "label" : "ARIA.currency.cp.label",
+            "abbrev" : "ARIA.currency.cp.abbrev",
+            "qty" : 0
+          },
+          "fp": {
+            "key" : "fp",
+            "label" : "ARIA.currency.fp.label",
+            "abbrev" : "ARIA.currency.fp.abbrev",
+            "qty" : 0
+          }
+        },
+        "alert": {
+          "type": "error",
+          "msg": ""
+        }
+      }
+    },
+    "character": {
+      "templates": [
+        "stats",
+        "common"
+      ]
+    },
+    "npc": {
+      "templates": [
+        "stats",
+        "common"
+      ]
+    },
+    "loot": {
+      "templates": [
+        "common"
+      ]
+    }
+  },
+  "Item": {
+    "types": [
+      "item",
+      "competence",
+      "origine",
+      "profession"
+    ],
+    "templates": {
+      "base" : {
+        "description" : "",
+        "source" : ""
+      },
+      "equipment" : {
+        "defBase" : 0,
+        "dmgBase": "",
+        "hands": 1,
+        "range": 0,
+        "equiped": false,
+        "slot": "",
+        "qty" : 1,
+        "qtymax" : null,
+        "price": 0,
+        "properties": {
+          "ranged": false,
+          "equipable": false,
+          "stackable": false,
+          "unique" : false,
+          "2Handed" : false,
+          "equipment" : false,
+          "weapon" : false,
+          "protection" : false
+        }
+      }
+    },
+    "item" : {
+      "templates": [
+        "base",
+        "equipment"
+      ],
+      "subtype" : ""
+    },
+    "competence": {
+      "templates": [
+        "base"
+      ],
+      "key": "",
+      "special": false,
+      "language": false,
+      "link1": "",
+      "link2": "",
+      "score": 0,
+      "bonus":0
+    },
+    "profession": {
+      "templates": [
+        "base"
+      ],
+      "key": "",
+      "competences": []
+    },
+    "origine": {
+      "templates": [
+        "base"
+      ],
+      "key": "",
+      "bonuses": {
+        "str" : 0,
+        "dex" : 0,
+        "end" : 0,
+        "int" : 0,
+        "cha" : 0
+      },
+      "competences": []
+    }
+  }
+}

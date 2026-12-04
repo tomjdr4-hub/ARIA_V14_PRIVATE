@@ -1,0 +1,37 @@
+{
+  "name": "Capuchon",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Vetements/cloak-hooded-blue.webp",
+  "effects": [],
+  "_id": "xmtrBWQlTsW3x90Z",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "head",
+    "qty": 1,
+    "qtymax": null,
+    "price": 11,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "cloath"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!xmtrBWQlTsW3x90Z"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Programmation",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "ROcWwnr8jpsuRPNf",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">M&eacute;lange d&rsquo;&eacute;lectronique et de connaissance des ordinateurs (les langages, le fonctionnement, etc.), c&rsquo;est la comp&eacute;tence qui permet de faire fonctionner tout ce qui rel&egrave;ve des syst&egrave;mes informatiques, m&ecirc;me ceux des aliens&hellip; Enfin, ceux qu&rsquo;on parvient &agrave; comprendre</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "INT",
+    "link2": "INTU",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ROcWwnr8jpsuRPNf"
+}

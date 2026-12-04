@@ -1,0 +1,23 @@
+{
+  "name": "Biologie, géologie",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "3OCBuaqwnQpOroWp",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Mesure la comp&eacute;tence du personnage dans les sciences de la vie et les sciences appliqu&eacute;es, &agrave; la fois sur le plan intellectuel (l&rsquo;&eacute;tendue de ses connaissances) mais aussi pratique (sa capacit&eacute; &agrave; utiliser des &eacute;quipements de laboratoire, &agrave; cr&eacute;er des produits chimiques, etc.)</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!3OCBuaqwnQpOroWp"
+}

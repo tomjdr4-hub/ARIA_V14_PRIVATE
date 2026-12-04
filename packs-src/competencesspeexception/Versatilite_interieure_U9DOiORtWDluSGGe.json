@@ -1,0 +1,23 @@
+{
+  "name": "Versatilité intérieure",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "U9DOiORtWDluSGGe",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Une fois par sc&eacute;nario, vous pouvez inverser le r&eacute;sultat d&rsquo;un jet de d&eacute;s, transformant les dizaines en unit&eacute;s et r&eacute;ciproquement. </span></p>\n<p><span class=\"fontstyle0\">Il est impossible d&rsquo;obtenir un succ&egrave;s critique de la sorte.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!U9DOiORtWDluSGGe"
+}

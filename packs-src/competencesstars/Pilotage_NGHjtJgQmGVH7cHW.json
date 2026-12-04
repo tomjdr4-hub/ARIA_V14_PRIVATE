@@ -1,0 +1,23 @@
+{
+  "name": "Pilotage",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "NGHjtJgQmGVH7cHW",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Diriger n&rsquo;importe quoi capable de se d&eacute;placer par lui-m&ecirc;me, depuis les montures animales jusqu&rsquo;aux navires spatiaux, en passant par les voitures, les motos, les engins antigravit&eacute; et autres bizarreries aliens.<br />Un test de Comprendre l&rsquo;&eacute;trange peut &ecirc;tre requis avant d&rsquo;employer les montures ou les machines les plus exotiques</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!NGHjtJgQmGVH7cHW"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Accuité du pédagogue",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "HRnN6DbWTIVfWlCF",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes en mesure d&rsquo;aider n&rsquo;importe qui pour peu que cela concerne votre domaine d&rsquo;expertise et que le calme soit de rigueur. </span></p>\n<p><span class=\"fontstyle0\">Votre jet de comp&eacute;tence remplace alors celui de la personne que vous avez aid&eacute;e.</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!HRnN6DbWTIVfWlCF"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Langues modernes",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "oYddOY3fFLpYkB2x",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">capacit&eacute; particuli&egrave;rement recherch&eacute;e pour les guides touristiques, cette comp&eacute;tence vous permet de communiquer avec les autres dans une langue &eacute;trang&egrave;re, quelle qu&rsquo;elle soit.<br />Outre la connaissance d&rsquo;autres langues, cette comp&eacute;tence repr&eacute;sente aussi votre ma&icirc;trise de l&rsquo;argot et, plus g&eacute;n&eacute;ralement, votre capacit&eacute; &agrave; vous faire comprendre par autrui avec les moyens du bord</span> </p>",
+    "source": "ARIA",
+    "key": "combat-rapproche",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!oYddOY3fFLpYkB2x"
+}

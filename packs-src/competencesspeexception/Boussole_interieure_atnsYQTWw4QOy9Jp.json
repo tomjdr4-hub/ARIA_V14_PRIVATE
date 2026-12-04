@@ -1,0 +1,23 @@
+{
+  "name": "Boussole intérieure",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "atnsYQTWw4QOy9Jp",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous savez toujours o&ugrave; est le septentrion et il vous est impossible de vous perdre</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!atnsYQTWw4QOy9Jp"
+}

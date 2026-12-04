@@ -1,0 +1,23 @@
+{
+  "name": "Polyglotte",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "YJVHB5MPnjHF4h0f",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous apprenez instantan&eacute;ment la langue de n&rsquo;importe qui, tant que vous pouvez l&rsquo;asperger de vos spores. Toutefois, m&ecirc;me si vous connaissez une langue, cela ne vous donne pas les organes n&eacute;cessaires pour la parler ou pour l&rsquo;entendre.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!YJVHB5MPnjHF4h0f"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Réparation en cours",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "OGYiVk63l8sBr2Gv",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous regagnez un Point de Vie &agrave; chaque fois que quelqu'un parvient &agrave; vous r&eacute;parer. Cela demande de r&eacute;ussir un test de Bricoler, bidouiller, et une heure de travail ininterrompu</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!OGYiVk63l8sBr2Gv"
+}

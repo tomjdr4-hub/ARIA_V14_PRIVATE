@@ -1,0 +1,37 @@
+{
+  "name": "Bottes",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Vetements/boots-simple-brown.webp",
+  "effects": [],
+  "_id": "tdNiAjp2eDxCZyQz",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "feet",
+    "qty": 1,
+    "qtymax": null,
+    "price": 100,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "cloath"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!tdNiAjp2eDxCZyQz"
+}

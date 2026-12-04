@@ -1,0 +1,23 @@
+{
+  "name": "Instinct du bidouilleur",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "Us0D6JZBBzEqEHyz",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous pouvez ajouter une caract&eacute;ristique inattendue &agrave; n&rsquo;importe quel objet sur lequel vous travaillez. Cette caract&eacute;ristique doit avoir un avantage et un d&eacute;faut</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Us0D6JZBBzEqEHyz"
+}

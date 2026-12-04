@@ -1,0 +1,23 @@
+{
+  "name": "Soigner",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "0zHE7O4DNzXOVjQ4",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Capacit&eacute; &agrave; diagnostiquer et &agrave; soigner. Efficace sur les Humains, moins sur les animaux de la Terre et souvent contreproductive sur les aliens. Un test de Soigner peut rendre un Point de Vie, une fois par jour</span> </p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0zHE7O4DNzXOVjQ4"
+}

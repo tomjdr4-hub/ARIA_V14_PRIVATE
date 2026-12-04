@@ -1,0 +1,19 @@
+{
+  "name": "Remplaçant",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "JrUdddMid360n02s",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes un&bull;e astronaute confirm&eacute;&bull;e, un&bull;e v&eacute;t&eacute;ran&bull;te. Avec 5 s&eacute;jours sur l&rsquo;ISS, vous &ecirc;tes l&rsquo;Am&eacute;ricain&bull;e qui totalise la plus longue p&eacute;riode dans l&rsquo;espace. Les pseudo-experts de la NASA vous ont m&ecirc;me recal&eacute;&bull;e &agrave; cause de cela&thinsp;: vous seriez &laquo;&thinsp;mentalement instable&thinsp;&raquo; &agrave; cause de &laquo;&thinsp;trop longues p&eacute;riodes en isolement&thinsp;&raquo;&thinsp;</span> </p>",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!JrUdddMid360n02s"
+}

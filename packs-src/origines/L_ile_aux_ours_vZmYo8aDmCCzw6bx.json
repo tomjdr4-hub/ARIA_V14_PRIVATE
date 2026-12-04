@@ -1,0 +1,26 @@
+{
+  "_id": "vZmYo8aDmCCzw6bx",
+  "name": "L'île aux ours",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Plus vous filez vers le midi et plus le froid devient mordant.</span></p>\n<p><span class=\"fontstyle0\"><span class=\"fontstyle0\">L&rsquo;&icirc;le est recouverte d&rsquo;une neige l&eacute;g&egrave;rement brillante, cristallin</span> .</span></p>",
+    "source": "",
+    "key": "lile-aux-ours",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!vZmYo8aDmCCzw6bx"
+}

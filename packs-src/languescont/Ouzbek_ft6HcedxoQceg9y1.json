@@ -1,0 +1,23 @@
+{
+  "name": "Ouzbek",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "ft6HcedxoQceg9y1",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ft6HcedxoQceg9y1"
+}

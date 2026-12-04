@@ -1,0 +1,26 @@
+{
+  "name": "Mars",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "_id": "FYm3aYthuGh7v2LA",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!FYm3aYthuGh7v2LA"
+}

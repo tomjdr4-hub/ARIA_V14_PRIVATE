@@ -1,0 +1,41 @@
+{
+  "_id": "Uh2Doc8Tf8ilkEfA",
+  "name": "Chasseur assassin",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "chasseur-assassin",
+    "competences": [
+      {
+        "_id": "kL3iIQmptbo1Rqrl",
+        "name": "Double trait",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes capable de d&eacute;cocher deux fl&egrave;ches en une seule attaque, soit sur la m&ecirc;me cible, soit sur deux cibles &eacute;loign&eacute;es de moins de dix m&egrave;tres l&rsquo;une de l&rsquo;autre</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+          "source": "",
+          "key": "double-trait",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Uh2Doc8Tf8ilkEfA"
+}

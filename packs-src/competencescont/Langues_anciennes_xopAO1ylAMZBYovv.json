@@ -1,0 +1,23 @@
+{
+  "name": "Langues anciennes",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "xopAO1ylAMZBYovv",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">cette comp&eacute;tence indique votre ma&icirc;trise des langues antiques, oubli&eacute;es ou disparues</span> </p>",
+    "source": "ARIA",
+    "key": "combat-rapproche",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!xopAO1ylAMZBYovv"
+}

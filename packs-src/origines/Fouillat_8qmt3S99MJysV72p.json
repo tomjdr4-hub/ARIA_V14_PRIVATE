@@ -1,0 +1,26 @@
+{
+  "_id": "8qmt3S99MJysV72p",
+  "name": "Fouillat",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Fouillat est davantage un port militaire &agrave; large rayon d&rsquo;action. </span></p>\n<p><span class=\"fontstyle0\">S&rsquo;il dispose d&rsquo;une ind&eacute;niable activit&eacute; commerciale, la proximit&eacute; des &icirc;les d&rsquo;Esperanza et Altabianca lui impose cependant d&rsquo;assurer la s&eacute;curit&eacute; de ses convois. </span></p>\n<p><span class=\"fontstyle0\">Ses patrouilles escortent donc r&eacute;guli&egrave;rement les navires jusqu&rsquo;au d&eacute;troit d&rsquo;Aqabah afin d&rsquo;&eacute;viter toute m&eacute;saventure.</span> </p>",
+    "source": "",
+    "key": "fouillat",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!8qmt3S99MJysV72p"
+}

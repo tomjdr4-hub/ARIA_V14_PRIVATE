@@ -1,0 +1,23 @@
+{
+  "name": "aria-v14-private",
+  "version": "1.0.0",
+  "description": "ARIA_V14_PRIVATE - Système Aria (Game of Rôles) pour Foundry VTT v14",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "css": "sass --no-source-map --style=expanded scss/aria.scss css/aria.css",
+    "css:watch": "sass --no-source-map --style=expanded --watch scss/aria.scss css/aria.css",
+    "packs:convert-legacy": "node tools/convert-legacy-packs.mjs",
+    "packs": "node tools/build-packs.mjs",
+    "packs:extract": "node tools/extract-packs.mjs",
+    "build": "npm run css && npm run packs",
+    "release": "npm run build && node tools/make-release.mjs"
+  },
+  "author": "Dilomos (système d'origine), tomjdr4-hub (adaptation v14)",
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.0",
+    "archiver": "^7.0.1",
+    "sass": "^1.89.2"
+  }
+}

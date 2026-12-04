@@ -1,0 +1,37 @@
+{
+  "name": "Fourreau (bandoulière)",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Vetements/quiver-gold-red.webp",
+  "effects": [],
+  "_id": "hIDEZHPUGP5Trq3r",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "quiver",
+    "qty": 1,
+    "qtymax": null,
+    "price": 370,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "cloath"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!hIDEZHPUGP5Trq3r"
+}

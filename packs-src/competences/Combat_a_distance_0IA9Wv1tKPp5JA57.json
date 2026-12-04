@@ -1,0 +1,22 @@
+{
+  "name": "Combat à distance",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "0IA9Wv1tKPp5JA57",
+  "system": {
+    "description": "<p>Permet d’utiliser des armes à projectiles (arcs, arbalètes…) ou de lancer (couteau, bolas…). La même compétence est utilisée pour toutes les armes à distance mais le MJ peut imposer un malus de -10 % s’il estime l’arme employée trop exotique pour le personnage.</p>",
+    "source": "ARIA",
+    "key": "combat-distance",
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!0IA9Wv1tKPp5JA57",
+  "effects": []
+}

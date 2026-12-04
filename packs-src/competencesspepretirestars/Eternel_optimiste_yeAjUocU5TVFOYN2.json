@@ -1,0 +1,23 @@
+{
+  "name": "Éternel optimiste",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "yeAjUocU5TVFOYN2",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous ne pouvez pas perdre de Points de Sant&eacute; Mentale ni recevoir de troubles mentaux.</span> </p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!yeAjUocU5TVFOYN2"
+}

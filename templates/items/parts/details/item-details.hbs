@@ -1,0 +1,23 @@
+<div class="form-header">Type d'objet</div>
+<div class="form-group">
+    <label>Sous-catégorie</label>
+    <div class="form-fields">
+        <select name="system.subtype" data-type="String" style="width:100%">
+            {{selectOptions optionsSubCatDrop selected=system.subtype localize=true}}
+        </select>
+    </div>
+</div>
+
+{{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/equipment-details.hbs"}}
+
+{{#if (or (or (equals system.subtype "melee") (equals system.subtype "ranged")) system.properties.weapon) }}
+    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/weapon-details.hbs"}}
+{{/if}}
+{{#if (or (equals system.subtype "ranged") system.properties.ranged) }}
+    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/ranged-details.hbs"}}
+{{/if}}
+{{#if (or (or (equals system.subtype "armor") (equals system.subtype "shield")) system.properties.protection) }}
+    {{> "systems/ARIA_V14_PRIVATE/templates/items/parts/details/protection-details.hbs"}}
+{{/if}}
+
+

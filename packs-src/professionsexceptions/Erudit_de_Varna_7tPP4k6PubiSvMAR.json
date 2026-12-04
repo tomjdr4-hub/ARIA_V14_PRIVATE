@@ -1,0 +1,41 @@
+{
+  "_id": "7tPP4k6PubiSvMAR",
+  "name": "Erudit de Varna",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "erudit-de-varna",
+    "competences": [
+      {
+        "_id": "Nkw8TzKwn2c18fNY",
+        "name": "Pigeonnier",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes l&rsquo;ami de tous les PNJ &laquo; du Pigeonnier &raquo; du monde d&rsquo;Aria et ceux-ci vous traiteront comme un fr&egrave;re. </span></p>\n<p><span class=\"fontstyle0\">De plus, il y a 2% de chances qu&rsquo;un personnage au hasard soit reli&eacute; au clan du Pigeonnier, vous aidant dans votre qu&ecirc;te.</span></p>",
+          "source": "",
+          "key": "pigeonnier",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!7tPP4k6PubiSvMAR"
+}

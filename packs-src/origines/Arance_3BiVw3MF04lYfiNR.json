@@ -1,0 +1,26 @@
+{
+  "_id": "3BiVw3MF04lYfiNR",
+  "name": "Arance",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Petite bourgade &ndash; elle ne s&rsquo;est pas encore suffisamment agrandie pour pr&eacute;tendre &agrave; autre chose &ndash; situ&eacute;e non loin de la fronti&egrave;re et qui, de ce fait, a d&eacute;velopp&eacute; un commerce florissant avec Varna</span> .</p>\n<p><span class=\"fontstyle0\">Arance assure sa croissance et pourrait m&ecirc;me, &agrave; terme, rayonner &eacute;conomiquement aux alentours</span> &nbsp;</p>\n<p>&nbsp;</p>",
+    "source": "",
+    "key": "arance",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!3BiVw3MF04lYfiNR"
+}

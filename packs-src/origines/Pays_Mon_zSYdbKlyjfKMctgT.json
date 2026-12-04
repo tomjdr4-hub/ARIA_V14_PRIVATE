@@ -1,0 +1,50 @@
+{
+  "_id": "zSYdbKlyjfKMctgT",
+  "name": "Pays Môn",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Royaume technologiquement peu avanc&eacute; situ&eacute; au septentrion d&rsquo;Aria, le plus souvent en proie aux invasions de barbares</span> </p>",
+    "source": "",
+    "key": "pays-mon",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "WfhbMTH7cDcvfynj",
+        "name": "Mon",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 600000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue du peuple du pays M&ocirc;n.</p>",
+          "source": "",
+          "key": "mon",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!zSYdbKlyjfKMctgT"
+}

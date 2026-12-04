@@ -1,0 +1,23 @@
+{
+  "name": "Guitariste émérite",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "mecOgKwjI64BAPQp",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">si les PJ ont mis la main sur une guitare, dans l&rsquo;&eacute;pave de SpaceY, Elena Serova peut s&rsquo;en servir comme objet f&eacute;tiche. En outre, elle peut consacrer une heure, une fois par jour, &agrave; jouer des balades russes en s&rsquo;accompagnant &agrave; la guitare, ce qui rend un Point de Sant&eacute; Mentale &agrave; tous ses auditeurs (y compris elle-m&ecirc;me).</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!mecOgKwjI64BAPQp"
+}

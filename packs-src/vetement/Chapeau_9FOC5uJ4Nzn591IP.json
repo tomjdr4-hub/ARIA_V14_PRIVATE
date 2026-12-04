@@ -1,0 +1,37 @@
+{
+  "name": "Chapeau",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Vetements/hat-belted-simple-brown.webp",
+  "effects": [],
+  "_id": "9FOC5uJ4Nzn591IP",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "head",
+    "qty": 1,
+    "qtymax": null,
+    "price": 50,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "cloath"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!9FOC5uJ4Nzn591IP"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Invisibilisation",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "pnuI38uvt6HkBcWq",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">&Agrave; l&rsquo;instar de nombreuses femmes d&rsquo;Aqabah, vous pouvez devenir invisible aux yeux du monde. </span></p>\n<p><span class=\"fontstyle0\">Vous &ecirc;tes toujours l&agrave; mais les gens ne font tout simplement pas attention &agrave; vous, &agrave; moins que vous ne tentiez une action marquante &agrave; leur encontre. </span></p>\n<p><span class=\"fontstyle0\">Quand vous utilisez cette comp&eacute;tence, vous faites un jet sous Invisibilisation &agrave; chaque fois que vous quittez une pi&egrave;ce et/ou abordez un nouveau groupe de personnes. </span></p>\n<p><span class=\"fontstyle0\">En cas d&rsquo;&eacute;chec, vous &ecirc;tes automatiquement le centre de l&rsquo;attention et la source de toutes les suspicions.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!pnuI38uvt6HkBcWq"
+}

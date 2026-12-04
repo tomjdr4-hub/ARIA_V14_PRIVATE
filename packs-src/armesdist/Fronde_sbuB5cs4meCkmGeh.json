@@ -1,0 +1,38 @@
+{
+  "name": "Fronde",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/ArmesDistances/slingshot-wood.webp",
+  "effects": [],
+  "_id": "sbuB5cs4meCkmGeh",
+  "system": {
+    "description": "",
+    "source": "",
+    "defBase": 0,
+    "hands": 1,
+    "range": "100m",
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 100,
+    "dmgBase": "1d6",
+    "properties": {
+      "ranged": true,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": true,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "ranged"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!sbuB5cs4meCkmGeh"
+}

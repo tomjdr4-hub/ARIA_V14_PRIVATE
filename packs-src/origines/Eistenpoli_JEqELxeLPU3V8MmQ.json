@@ -1,0 +1,50 @@
+{
+  "_id": "JEqELxeLPU3V8MmQ",
+  "name": "Eistenpoli",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Pass&eacute; glorieux de ville marchande entre Aria et l&rsquo;Amasya, elle est d&eacute;sormais une<br />cit&eacute; en ruine, compos&eacute;e d&rsquo;&agrave; peine quelques murets &eacute;clat&eacute;s par le passage incessant des troupes</span> </p>",
+    "source": "",
+    "key": "eistenpoli",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "p9SS8FmMlFQxTK8D",
+        "name": "Osmanlien",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 500000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue de l'Osmanlie.</p>",
+          "source": "",
+          "key": "osmanlien",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!JEqELxeLPU3V8MmQ"
+}

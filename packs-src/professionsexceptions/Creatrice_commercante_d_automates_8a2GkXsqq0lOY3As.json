@@ -1,0 +1,41 @@
+{
+  "_id": "8a2GkXsqq0lOY3As",
+  "name": "Créatrice commerçante d'automates",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "creatrice-commercante-dautomates",
+    "competences": [
+      {
+        "_id": "sMeqtYtXH0UYp7f1",
+        "name": "Lien tellurique",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes li&eacute;e &agrave; votre cristal, exploitable pour n&rsquo;importe quel automate et qui ne peut &ecirc;tre &eacute;teint ou d&eacute;truit sans votre consentement. </span></p>\n<p><span class=\"fontstyle0\">Tout automate fabriqu&eacute; s&rsquo;av&egrave;re donc totalement fonctionnel, sans possibilit&eacute; de panne</span></p>",
+          "source": "",
+          "key": "lien-tellurique",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!8a2GkXsqq0lOY3As"
+}

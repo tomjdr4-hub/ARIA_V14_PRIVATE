@@ -1,0 +1,23 @@
+{
+  "name": "Observer",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "IyssqdzwCB5eTaXD",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Percevoir tout ce qui n&rsquo;est pas &eacute;vident gr&acirc;ce &agrave; ses sens. Attention, certains aliens disposent de plus de cinq sens et d&rsquo;autres moins&hellip; Ou n&rsquo;ont pas ceux auxquels les Hommes sont habitu&eacute;s</span></p>",
+    "source": "",
+    "key": "",
+    "special": false,
+    "language": false,
+    "link1": "END",
+    "link2": "INTU",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!IyssqdzwCB5eTaXD"
+}

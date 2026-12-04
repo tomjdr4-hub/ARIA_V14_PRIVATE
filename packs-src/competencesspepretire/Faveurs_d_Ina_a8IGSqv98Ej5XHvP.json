@@ -1,0 +1,23 @@
+{
+  "name": "Faveurs d'Ina",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "a8IGSqv98Ej5XHvP",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">La d&eacute;esse de la compassion vous a en sa sainte garde.</span></p>\n<p><span class=\"fontstyle0\">Pour les dix prochains affrontements, vous ignorez la premi&egrave;re blessure qui vous est inflig&eacute;e et ne subissez pas la perte de points de vie correspondante.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!a8IGSqv98Ej5XHvP"
+}

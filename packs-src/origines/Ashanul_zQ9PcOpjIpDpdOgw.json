@@ -1,0 +1,50 @@
+{
+  "_id": "zQ9PcOpjIpDpdOgw",
+  "name": "Ashanul",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Deuxi&egrave;me cit&eacute; d&rsquo;importance d&rsquo;Aqabah, Ashanul doit sa c&eacute;l&eacute;brit&eacute; &agrave; deux &eacute;l&eacute;ments distincts : la source de l'Ufsan et ses combattants</span> .</p>",
+    "source": "",
+    "key": "ashanul",
+    "bonuses": {
+      "str": 0,
+      "dex": 0,
+      "end": 0,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "PcxIlJ0SDI2neH3U",
+        "name": "Aqab",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 300000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue officielle du Sultanat d'Aqabah.</p>",
+          "source": "",
+          "key": "aqab",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!zQ9PcOpjIpDpdOgw"
+}

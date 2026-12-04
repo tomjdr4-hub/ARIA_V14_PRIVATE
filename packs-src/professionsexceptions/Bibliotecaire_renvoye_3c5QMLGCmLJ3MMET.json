@@ -1,0 +1,41 @@
+{
+  "_id": "3c5QMLGCmLJ3MMET",
+  "name": "Bibliotécaire renvoyé",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "bibliotecaire-renvoye",
+    "competences": [
+      {
+        "_id": "K58SFivbF52VrLrl",
+        "name": "Hypergraphie",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes capable de recopier n&rsquo;importe quel ouvrage en un temps record. </span></p>\n<p><span class=\"fontstyle0\">M&ecirc;me les codex ne vous prennent que quelques jours. </span></p>\n<p><span class=\"fontstyle0\">En recopiant les textes, vous vous souvenez de toutes les informations &agrave; partir du moment o&ugrave; vous vous savez dans quel lieu vous les aviez copi&eacute;es</span> </p>",
+          "source": "",
+          "key": "hypergraphie",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!3c5QMLGCmLJ3MMET"
+}

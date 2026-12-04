@@ -1,0 +1,62 @@
+{
+  "_id": "Efrq7EkME1m70Zr2",
+  "name": "Naufragé dimensionnel",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "naufrage-dimensionnel",
+    "competences": [
+      {
+        "_id": "9vIHjZ1ebJ7JBJ0I",
+        "name": "Flamme",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": null,
+          "source": "",
+          "key": "flamme",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "xgDxYKLO0tNunobW",
+        "name": "Myopie extralucide",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Lorsque vous retirez vos lunettes, vous pouvez localiser en pens&eacute;e une personne et savoir ce qu&rsquo;elle est en train de faire. </span></p>\n<p><span class=\"fontstyle0\">Ces visions vous d&eacute;sorientent l&eacute;g&egrave;rement et vous pr&eacute;f&eacute;rez conserver vos lunettes. </span></p>\n<p><span class=\"fontstyle0\">Vous ne pouvez recourir &agrave; la myopie extralucide que dix fois au cours de la campagne.</span> </p>",
+          "source": "",
+          "key": "myopie-extralucide",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": null
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!Efrq7EkME1m70Zr2"
+}

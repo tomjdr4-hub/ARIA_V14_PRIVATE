@@ -1,0 +1,22 @@
+{
+  "name": "Artisanat / Construire",
+  "type": "competence",
+  "flags": {},
+  "img": "/systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "_id": "06xWRI72g0dFiUeV",
+  "system": {
+    "description": "<p>Permet de fabriquer des objets manuellement, pour peu que l’on dispose du matériel et des outils nécessaires.</p>",
+    "source": "ARIA",
+    "key": "artisanat",
+    "language": false,
+    "link1": "DEX",
+    "link2": "INT",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!06xWRI72g0dFiUeV",
+  "effects": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Cuir rigide",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armures/breastplate-banded-leather-brown.webp",
+  "effects": [],
+  "_id": "f5zpCxpYlF6FTD8i",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": 2,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "chest",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1000,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": true,
+      "2h": false
+    },
+    "subtype": "armor"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!f5zpCxpYlF6FTD8i"
+}

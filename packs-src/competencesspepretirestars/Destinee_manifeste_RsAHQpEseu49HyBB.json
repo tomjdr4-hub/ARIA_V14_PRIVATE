@@ -1,0 +1,23 @@
+{
+  "name": "Destinée manifeste",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "RsAHQpEseu49HyBB",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">S&rsquo;il y a une chance de survivre &agrave; n&rsquo;importe quoi, vous faites forc&eacute;ment partie de ceux qui auront cette chance.<br />Caract&egrave;re vindicatif : Ceux qui vous ont fait du tort doivent payer. Le pardon n&rsquo;est pas dans votre nature</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!RsAHQpEseu49HyBB"
+}

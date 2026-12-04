@@ -1,0 +1,37 @@
+{
+  "name": "Cuir souple",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armures/vest-leather-tattered-white.webp",
+  "effects": [],
+  "_id": "VyBTD4nFLWaCdpIT",
+  "system": {
+    "description": "",
+    "source": "ARIA",
+    "defBase": 1,
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "chest",
+    "qty": 1,
+    "qtymax": null,
+    "price": 300,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": true,
+      "2h": false
+    },
+    "subtype": "armor"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!VyBTD4nFLWaCdpIT"
+}

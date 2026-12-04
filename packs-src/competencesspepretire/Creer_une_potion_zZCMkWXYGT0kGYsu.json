@@ -1,0 +1,23 @@
+{
+  "name": "Créer une potion",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "zZCMkWXYGT0kGYsu",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 60
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!zZCMkWXYGT0kGYsu"
+}

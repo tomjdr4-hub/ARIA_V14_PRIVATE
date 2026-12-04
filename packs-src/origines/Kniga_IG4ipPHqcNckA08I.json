@@ -1,0 +1,55 @@
+{
+  "_id": "IG4ipPHqcNckA08I",
+  "name": "Kniga",
+  "type": "origine",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/origines/origines.webp",
+  "effects": [],
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Nation &eacute;loign&eacute;e et myst&eacute;rieuse situ&eacute;e loin au midi de la mer de la Morsure. </span></p>\n<p><span class=\"fontstyle0\">Son alchimie et ses automates sont sources de nombreuses l&eacute;gendes</span> </p>",
+    "source": "Chroniques Oubliées DRS",
+    "key": "kniga",
+    "bonuses": {
+      "str": 0,
+      "dex": -2,
+      "end": 2,
+      "int": 0,
+      "cha": 0
+    },
+    "competences": [
+      {
+        "_id": "JLIKw27J7L8wipL1",
+        "name": "Knigien",
+        "type": "competence",
+        "folder": "ieooHyKFmtIhfz0j",
+        "sort": 100000,
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+        "effects": [],
+        "system": {
+          "description": "<p>Langue parl&eacute;e &agrave; Kniga</p>",
+          "source": "",
+          "key": "knigien",
+          "special": true,
+          "language": true,
+          "link1": "",
+          "link2": "",
+          "score": 0
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ],
+    "racial": "",
+    "age": "",
+    "longevity": "",
+    "height": "",
+    "weight": ""
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!IG4ipPHqcNckA08I"
+}

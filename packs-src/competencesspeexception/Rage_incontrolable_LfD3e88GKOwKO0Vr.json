@@ -1,0 +1,23 @@
+{
+  "name": "Rage incontrôlable",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "LfD3e88GKOwKO0Vr",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">&Agrave; chaque contrari&eacute;t&eacute; majeure, vous lancez 1d100.</span></p>\n<p><span class=\"fontstyle0\">Si vous obtenez entre 90 et 100, DJLutin perd la raison et devient berserk, cassant tout autour de lui et s&rsquo;en prenant &agrave; tout le monde par ordre de proximit&eacute;. </span></p>\n<p><span class=\"fontstyle0\">La rage incontr&ocirc;lable dure trois tours de combat puis DJLutin plonge dans une profonde d&eacute;pression d&rsquo;une demi-journ&eacute;e, au cours de laquelle il ne peut plus effectuer aucun jet.</span> <br style=\"font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: -webkit-auto; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" /><br /></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!LfD3e88GKOwKO0Vr"
+}

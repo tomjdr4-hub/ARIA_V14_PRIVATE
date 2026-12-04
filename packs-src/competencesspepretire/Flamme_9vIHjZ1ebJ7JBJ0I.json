@@ -1,0 +1,23 @@
+{
+  "name": "Flamme",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "9vIHjZ1ebJ7JBJ0I",
+  "system": {
+    "description": null,
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 50
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!9vIHjZ1ebJ7JBJ0I"
+}

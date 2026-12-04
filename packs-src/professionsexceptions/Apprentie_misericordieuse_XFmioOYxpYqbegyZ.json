@@ -1,0 +1,83 @@
+{
+  "_id": "XFmioOYxpYqbegyZ",
+  "name": "Apprentie miséricordieuse",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "apprentie-misericordieuse",
+    "competences": [
+      {
+        "_id": "76OuSCO42DKvts2N",
+        "name": "Modélisation",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "modelisation",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 60
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "xjBHEXVaUZUmP9hZ",
+        "name": "Voler la magie",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "",
+          "source": "",
+          "key": "voler-la-magie",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 30
+        },
+        "ownership": {
+          "default": 0
+        }
+      },
+      {
+        "_id": "88TTA2neBvmfUMaj",
+        "name": "Affinité magique",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Apr&egrave;s tout &eacute;chec li&eacute; &agrave; la magie, Elhana peut tenter un jet sous Affinit&eacute; magique. </span></p>\n<p><span class=\"fontstyle0\">Le r&eacute;sultat de ce jet remplace l&rsquo;&eacute;chec magique pr&eacute;c&eacute;dent.</span> </p>",
+          "source": "",
+          "key": "affinite-magique",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 50
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!XFmioOYxpYqbegyZ"
+}

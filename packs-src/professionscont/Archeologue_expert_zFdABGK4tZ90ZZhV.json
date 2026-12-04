@@ -1,0 +1,19 @@
+{
+  "name": "Archéologue expert",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "zFdABGK4tZ90ZZhV",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!zFdABGK4tZ90ZZhV"
+}

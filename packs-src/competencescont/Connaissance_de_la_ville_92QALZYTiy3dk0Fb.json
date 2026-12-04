@@ -1,0 +1,23 @@
+{
+  "name": "Connaissance de la ville",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "92QALZYTiy3dk0Fb",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">m&eacute;lange de sens de l&rsquo;orientation, d&rsquo;habitudes de vie et d&rsquo;arpentage des quartiers, cette comp&eacute;tence est utilis&eacute;e d&egrave;s lors que vous cherchez &agrave; obtenir un savoir g&eacute;n&eacute;ral concernant un lieu ou un b&acirc;timent de la ville &ndash; nom, r&eacute;putation aupr&egrave;s du public, taille, etc</span> </p>",
+    "source": "ARIA",
+    "key": "connaissance-de-la-nature",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!92QALZYTiy3dk0Fb"
+}

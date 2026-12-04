@@ -1,0 +1,41 @@
+{
+  "_id": "5WWnGgQy5onIQoFa",
+  "name": "Assassin déchu",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "assassin-dechu",
+    "competences": [
+      {
+        "_id": "9tTPkvp8Ntrwtp7f",
+        "name": "Souffle intérieur",
+        "type": "competence",
+        "flags": {},
+        "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+        "effects": [],
+        "system": {
+          "description": "<p><span class=\"fontstyle0\">Vous pouvez &agrave; tout moment d&eacute;penser 1 ou plusieurs points de souffle int&eacute;rieur pour obtenir un bonus de Combat rapproch&eacute; </span><span class=\"fontstyle0\">ou de Courir, sauter &eacute;quivalent.</span></p>\n<p><span class=\"fontstyle0\">Vous pouvez r&eacute;cup&eacute;rer tous vos points de souffle int&eacute;rieur au terme d&rsquo;une heure de m&eacute;ditation.</span></p>",
+          "source": "",
+          "key": "souffle-interieur",
+          "special": true,
+          "language": false,
+          "link1": "",
+          "link2": "",
+          "score": 10
+        },
+        "ownership": {
+          "default": 0
+        }
+      }
+    ]
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!5WWnGgQy5onIQoFa"
+}

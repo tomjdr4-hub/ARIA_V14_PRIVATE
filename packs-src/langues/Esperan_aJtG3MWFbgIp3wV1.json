@@ -1,0 +1,23 @@
+{
+  "name": "Esperan",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/languages.webp",
+  "effects": [],
+  "_id": "aJtG3MWFbgIp3wV1",
+  "system": {
+    "description": "<p>Dialecte de l'ile d'Esperanza.</p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": true,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!aJtG3MWFbgIp3wV1"
+}

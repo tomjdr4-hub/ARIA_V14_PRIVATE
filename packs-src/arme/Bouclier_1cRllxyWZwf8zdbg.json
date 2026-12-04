@@ -1,0 +1,44 @@
+{
+  "_id": "1cRllxyWZwf8zdbg",
+  "name": "Bouclier",
+  "type": "item",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Armes/round-wooden-boss-steel-brown.webp",
+  "effects": [],
+  "system": {
+    "description": "<p>La <strong>DEF</strong> s'additionne &agrave; celle de l'armure.</p>",
+    "source": "ARIA",
+    "defBase": 1,
+    "hands": "1",
+    "range": 0,
+    "equiped": false,
+    "slot": "hand",
+    "qty": 1,
+    "qtymax": null,
+    "price": 600,
+    "properties": {
+      "ranged": false,
+      "equipable": true,
+      "stackable": false,
+      "unique": false,
+      "2Handed": false,
+      "equipment": true,
+      "weapon": false,
+      "protection": true,
+      "two-handed": false,
+      "2h": false,
+      "spell": false,
+      "effects": false,
+      "tailored": false,
+      "dr": false
+    },
+    "subtype": "shield",
+    "rarity": "common",
+    "defBonus": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!1cRllxyWZwf8zdbg"
+}

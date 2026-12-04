@@ -1,0 +1,48 @@
+{
+  "name": "Roi de fer",
+  "type": "item",
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/items/Monnaie/PieceFer.png",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": "<p>1 Couronne d'or = 10 Orbes d'argent = 100 Sceptres de cuivre = <strong>1000 Rois de fer</strong></p>",
+    "source": "",
+    "defBase": 0,
+    "dmgBase": "",
+    "hands": 1,
+    "range": 0,
+    "equiped": false,
+    "slot": "",
+    "qty": 1,
+    "qtymax": null,
+    "price": 1,
+    "properties": {
+      "ranged": false,
+      "equipable": false,
+      "stackable": true,
+      "unique": false,
+      "2Handed": false,
+      "equipment": false,
+      "weapon": false,
+      "protection": false,
+      "2h": false
+    },
+    "subtype": "",
+    "rarity": "common"
+  },
+  "_stats": {
+    "systemId": "aria",
+    "systemVersion": "2.2.0",
+    "coreVersion": "10.286",
+    "createdTime": 1664043939188,
+    "modifiedTime": 1664044138352,
+    "lastModifiedBy": "UEa3uVsKmbVbmFY5"
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PqKWsLoofoQ7YsDP",
+  "_key": "!items!PqKWsLoofoQ7YsDP"
+}

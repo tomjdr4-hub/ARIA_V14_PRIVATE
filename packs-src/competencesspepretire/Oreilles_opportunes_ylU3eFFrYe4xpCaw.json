@@ -1,0 +1,23 @@
+{
+  "name": "Oreilles opportunes",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "ylU3eFFrYe4xpCaw",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Vous &ecirc;tes au courant des rumeurs les plus pointues sur un sujet pr&eacute;cis. </span></p>\n<p><span class=\"fontstyle0\">Une fois par jour, vous pouvez demander &agrave; votre MJ des renseignements sur un th&egrave;me sp&eacute;cifique et ce dernier doit vous transmettre les &eacute;l&eacute;ments le concernant, &agrave; l&rsquo;exception des points identifi&eacute;s comme secrets. </span></p>\n<p><span class=\"fontstyle0\">Vous savez en outre quelles sont les rumeurs les plus fond&eacute;es.</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ylU3eFFrYe4xpCaw"
+}

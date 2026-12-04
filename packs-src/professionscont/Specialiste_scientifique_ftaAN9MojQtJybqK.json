@@ -1,0 +1,19 @@
+{
+  "name": "Spécialiste scientifique",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "ftaAN9MojQtJybqK",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ftaAN9MojQtJybqK"
+}

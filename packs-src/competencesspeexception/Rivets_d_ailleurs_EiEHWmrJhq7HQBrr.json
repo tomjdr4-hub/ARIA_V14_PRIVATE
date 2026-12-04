@@ -1,0 +1,23 @@
+{
+  "name": "Rivets d'ailleurs",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/capacitiesSpecial.webp",
+  "effects": [],
+  "_id": "EiEHWmrJhq7HQBrr",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Une fois par jour, vous pouvez faire appel &agrave; la magie de votre monde et ajouter votre score de Rivets d&rsquo;ailleurs &agrave; n&rsquo;importe quel jet de comp&eacute;tence ou de caract&eacute;ristique.</span></p>\n<p><span class=\"fontstyle0\">Tous vos autres jets souffrent alors d&rsquo;un malus de -10 % pour le reste de la journ&eacute;e.</span></p>\n<p><span class=\"fontstyle0\">Par ailleurs, vous souffrez d&rsquo;un malus de -30 % si vous combattez avec d&rsquo;autres armes que les v&ocirc;tres, qui proviennent &eacute;galement de votre monde</span></p>",
+    "source": "",
+    "key": "",
+    "special": true,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 30
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!EiEHWmrJhq7HQBrr"
+}

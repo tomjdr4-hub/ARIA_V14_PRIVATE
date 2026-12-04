@@ -1,0 +1,23 @@
+{
+  "name": "Piloter autre chose qu'une voiture",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "k4PNwlQAWrQqeSkK",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">moto, h&eacute;licopt&egrave;re, camion, hors-bord&hellip; Tout ce qui ne concerne pas le registre traditionnel de la voiture entre dans cette comp&eacute;tence. Vous l&rsquo;utilisez d&egrave;s lors que vous cherchez &agrave; vous d&eacute;placer &agrave; bord de&hellip; Eh bien, autre chose qu&rsquo;une voiture</span> </p>",
+    "source": "ARIA",
+    "key": "connaissance-de-la-nature",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!k4PNwlQAWrQqeSkK"
+}

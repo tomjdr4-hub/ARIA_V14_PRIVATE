@@ -1,0 +1,23 @@
+{
+  "name": "Réflexes",
+  "type": "competence",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/competences/competences.webp",
+  "effects": [],
+  "_id": "ja8YpnUp75XXjocM",
+  "system": {
+    "description": "<p>Parfois, vous devrez être vif pour échapper à un éboulement, empêcher une noble d’avaler un poison ou protéger un enfant d’un carreau d’arbalète. Réflexes intervient précisément à ce moment-là. Les combats utilisent aussi cette compétence pour déterminer qui agit en premier. </p>",
+    "source": "ARIA",
+    "key": "reflexes",
+    "special": false,
+    "language": false,
+    "link1": "",
+    "link2": "",
+    "score": 0
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!ja8YpnUp75XXjocM"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Cinglé de la gâchette",
+  "type": "profession",
+  "flags": {},
+  "img": "systems/ARIA_V14_PRIVATE/ui/icons/professions/profession.webp",
+  "effects": [],
+  "_id": "HAj7hv26fPU0Vso4",
+  "system": {
+    "description": "",
+    "source": "",
+    "key": "",
+    "competences": []
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_key": "!items!HAj7hv26fPU0Vso4"
+}
